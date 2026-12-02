@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>NearFieldProbe · Scan workbench</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/probe.css">
+  <script src="/static/probe.js" defer></script>
+</head>
+<body>
+<header class="bar">
+  <div class="mark" aria-hidden="true"><span></span><span></span><span></span></div>
+  <div class="brand"><strong>NearFieldProbe</strong><small>Microwave scanner workbench</small></div>
+  <div class="bar-end">
+    <button id="refresh-library">Refresh library</button>
+    <button id="exchange-open">Evidence exchange</button>
+  </div>
+</header>
+<main class="workspace">
+  <aside class="side" aria-label="Observation library">
+    <section class="section">
+      <h2>Observation library</h2>
+      <label for="sample">Teaching fixture</label>
+      <select id="sample"></select>
+      <button id="open-sample" class="accent">Open fixture</button>
+      <form id="upload">
+        <label for="capture-file">Native scanner ZIP</label>
+        <input id="capture-file" type="file" accept=".zip" required>
+        <button id="import-native">Import scan</button>
+      </form>
+    </section>
+    <section class="section">
+      <h2>Original scans</h2>
+      <div id="captures"></div>
+    </section>
+    <section class="section">
+      <h2>Saved findings <span id="saved-count" class="count"></span></h2>
+      <div id="saved"></div>
+    </section>
+  </aside>
+  <section class="instrument" aria-label="Probe measurement image">
+    <div class="heading">
+      <div><p class="eyebrow" id="provenance">Native scanner workbench</p>
+        <h1 id="capture-title">Open a scanner observation</h1><p id="capture-note"></p></div>
+      <div class="download-stack">
+        <a id="original-download" hidden>Original ZIP</a>
+        <a id="stage-download" hidden>Stage clock CSV</a>
+        <a id="terminal-download" hidden>Termination CSV</a>
+      </div>
+    </div>
+    <div class="control-row">
+      <label>Frequency <select id="frequency"></select></label>
+      <label>Lift sweep <select id="sweep"></select></label>
+      <label>Original plane <select id="channel">
+        <option value="magnitude">Receiver magnitude</option>
+        <option value="real">In phase</option>
+        <option value="imaginary">Quadrature</option>
+        <option value="phase">Receiver phase</option>
+        <option value="height">Measured relief</option>
+        <option value="lift">Stage position</option>
+      </select></label>
+    </div>
+    <div class="canvas-tabs">
+      <div class="view-tabs" role="group" aria-label="Image source">
+        <button id="show-original" aria-pressed="true">Original</button>
+        <button id="show-support" aria-pressed="false" disabled>Support</button>
+        <button id="show-result" aria-pressed="false" disabled>Result</button>
+      </div>
+      <label for="layer" class="sr-only">Result layer</label>
+      <select id="layer" hidden></select>
+    </div>
+    <div class="canvas">
+      <div id="image-placement">
+        <img id="scan-image" src="/preview.png" alt="Scanner measurement image" draggable="false">
+        <span id="marker" hidden></span>
+      </div>
+    </div>
+    <div class="legend" id="legend" hidden aria-label="Displayed measurement range">
+      <span id="legend-low"></span><span id="legend-gradient" aria-hidden="true"></span><span id="legend-high"></span>
+    </div>
+    <div class="read-row">
+      <p id="point-readout">Select a measured cell to inspect its original reading.</p>
+      <button id="profile-download" hidden>Result transect CSV</button>
+      <a id="patch-download" hidden>Raw window ZIP</a>
+    </div>
+    <output id="status" role="status" aria-live="polite"></output>
+    <section id="result-detail" class="detail-card" hidden>
+      <h2>Measurement evidence</h2>
+      <div id="key-facts"></div>
+      <details><summary>All measured fields</summary><pre id="complete-facts"></pre></details>
+    </section>
+  </section>
+  <aside class="side measure" aria-label="Measurements and finding output">
+    <section class="section">
+      <h2>Measure scan</h2>
+      <label for="operation">Measurement</label>
+      <select id="operation"></select>
+      <p id="operation-hint" class="hint"></p>
+      <div id="return-selection" hidden>
+        <label for="return-capture">Independent scan</label>
+        <select id="return-capture"></select>
+      </div>
+      <div id="check-selection" hidden>
+        <label for="check-kind">Scanner check</label>
+        <select id="check-kind"></select>
+      </div>
+      <details class="options"><summary>Measurement settings</summary>
+        <label for="options">Parameters as JSON</label>
+        <textarea id="options" rows="7" spellcheck="false">{}</textarea>
+      </details>
+      <button id="run-measure" class="accent" disabled>Run measurement</button>
+    </section>
+    <section class="section" id="finding-wrap" hidden>
+      <h2>Current finding</h2>
+      <div class="metric">
+        <div><strong id="metric-value"></strong> <span id="metric-unit"></span></div>
+        <p id="metric-label"></p>
+      </div>
+      <form id="save">
+        <label for="finding-name">Finding name</label>
+        <input id="finding-name" required maxlength="95">
+        <button id="save-finding" class="accent">Save finding</button>
+      </form>
+      <button id="reproduce">Reproduce from originals</button>
+      <div class="finding-downloads"><a id="report-download">Report CSV</a>
+        <a id="values-download">Numerical ZIP</a><a id="evidence-download" hidden>Evidence ZIP</a></div>
+      <p id="finding-status" class="hint" role="status"></p>
+    </section>
+  </aside>
+</main>
+<dialog id="exchange">
+  <form method="dialog" class="dialog-heading"><h2>Evidence exchange</h2><button>Close</button></form>
+  <p class="hint">Replay the original scans before restoring a finding.</p>
+  <label for="evidence-file">Evidence ZIP</label>
+  <input id="evidence-file" type="file" accept=".zip">
+  <div class="finding-downloads">
+    <button id="inspect-exchange">Verify archive</button>
+    <button id="restore-exchange" class="accent" disabled>Restore finding</button>
+  </div>
+  <p id="exchange-status" role="status"></p>
+</dialog>
+</body>
+</html>

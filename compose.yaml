@@ -1,0 +1,17 @@
+name: nearfieldprobe-256
+services:
+  workbench:
+    build: .
+    image: nearfieldprobe:256
+    network_mode: bridge
+    init: true
+    ports:
+      - "127.0.0.1:${NEARFIELDPROBE_HOST_PORT:-20656}:8080"
+    environment:
+      NEARFIELDPROBE_DATA: /data
+      OPENBLAS_NUM_THREADS: '1'
+    volumes:
+      - measurements:/data
+volumes:
+  measurements:
+    name: ${NEARFIELDPROBE_VOLUME:-nearfieldprobe-256-data}
