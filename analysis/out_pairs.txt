@@ -1,0 +1,53 @@
+
+##### PAIR run-11@36.0 + run-12@59.0
+  G=12.327 Cinf=4.451 Cm=6.461@0.02725 Cf=8.750@0.02463  RMS=17.678 uS
+  SE: G=10.58 Cinf=0.432 Cm=0.923 tau_m=1.181 Cf=0.00584 tau_f=0.004951
+  shape ratios km=[np.float64(1.7650442630668737), np.float64(-1.047761735460685)] kf=[np.float64(1.8686722739589918), np.float64(-1.0754010801392644)] dist=0.107 swap_risk=True
+  domain counts: {'grid_points': 60501, 'guard_ok': 235, 'material_ok': 59180, 'both_ok': 0, 'guard_only': 235} chosen=[1.95, -1.1] mode=no-shared-feasible-compromise rg=0.0394 rm=0.0936
+    sheet run-11 left  eta=0.655 g8= 180.89 resid= 7.129 rg=0.0394 m8= 191.52 mret=  17.93 rm=0.0936 deliv=False
+    sheet run-11 right eta=0.345 g8=  95.48 resid= 3.763 rg=0.0394 m8= 191.52 mret=  17.93 rm=0.0936 deliv=False
+    sheet run-12 left  eta=0.265 g8=  73.31 resid= 2.889 rg=0.0394 m8= 191.52 mret=  17.93 rm=0.0936 deliv=False
+    sheet run-12 right eta=0.735 g8= 203.06 resid= 8.002 rg=0.0394 m8= 191.52 mret=  17.93 rm=0.0936 deliv=False
+
+##### SINGLE run-11@36.0
+  G=8.855 Cinf=3.371 Cm=10.448@0.02890 Cf=3.012@0.00400  RMS=4.468
+  km=[np.float64(1.7074918534192516), np.float64(-1.0275881251103212)] kf=[np.float64(3.1145186800799634), np.float64(-0.4251492064779263)] dist=1.531 swap_risk=False
+
+##### SINGLE run-12@59.0
+  G=9.184 Cinf=4.174 Cm=4.972@0.01803 Cf=13.204@0.03242  RMS=1.517
+  km=[np.float64(2.2080512793152214), np.float64(-1.0946802825658022)] kf=[np.float64(1.601836454127964), np.float64(-0.9807308915111219)] dist=0.617 swap_risk=False
+
+##### PAIR bridge-21@36.0 + bridge-22@59.0
+  G=12.464 Cinf=4.457 Cm=6.467@0.02724 Cf=8.739@0.02478  RMS=17.531 uS
+  SE: G=10.49 Cinf=0.4282 Cm=0.9136 tau_m=1.177 Cf=0.005795 tau_f=0.004959
+  shape ratios km=[np.float64(1.7654486041755684), np.float64(-1.0478909120475874)] kf=[np.float64(1.8621299768265234), np.float64(-1.07397292893045)] dist=0.100 swap_risk=True
+  domain counts: {'grid_points': 60501, 'guard_ok': 232, 'material_ok': 59178, 'both_ok': 0, 'guard_only': 232} chosen=[1.94, -1.11] mode=no-shared-feasible-compromise rg=0.0399 rm=0.0902
+  REGISTERED k=[1.67, -1.01]: rg=0.0942 (lim .04) rm=0.0500 (lim .10) -> guard_pass=False mat_pass=False
+    sheet bridge-21 left  eta=0.655 g8= 179.97 resid=16.954 rg=0.0942 m8= 191.75 mret=   9.59 rm=0.0500 deliv=False
+    sheet bridge-21 right eta=0.345 g8=  95.00 resid= 8.949 rg=0.0942 m8= 191.75 mret=   9.59 rm=0.0500 deliv=False
+    sheet bridge-22 left  eta=0.265 g8=  72.94 resid= 6.871 rg=0.0942 m8= 191.75 mret=   9.59 rm=0.0500 deliv=False
+    sheet bridge-22 right eta=0.735 g8= 202.03 resid=19.032 rg=0.0942 m8= 191.75 mret=   9.59 rm=0.0500 deliv=False
+
+##### PAIR bridge-61@36.0 + bridge-62@59.0
+  G=12.254 Cinf=4.455 Cm=6.488@0.02716 Cf=8.718@0.02495  RMS=17.722 uS
+  SE: G=10.58 Cinf=0.4337 Cm=0.9185 tau_m=1.196 Cf=0.005836 tau_f=0.005073
+  shape ratios km=[np.float64(1.76832915973724), np.float64(-1.0488062040812853)] kf=[np.float64(1.8550671013753974), np.float64(-1.0723842012876497)] dist=0.090 swap_risk=True
+  domain counts: {'grid_points': 60501, 'guard_ok': 230, 'material_ok': 59172, 'both_ok': 0, 'guard_only': 230} chosen=[1.94, -1.08] mode=no-shared-feasible-compromise rg=0.0398 rm=0.0849
+  REGISTERED k=[2.21, -1.09]: rg=0.1658 (lim .04) rm=0.2158 (lim .10) -> guard_pass=False mat_pass=True
+    sheet bridge-61 left  eta=0.655 g8= 178.81 resid=29.656 rg=0.1658 m8= 192.72 mret=  41.58 rm=0.2158 deliv=False
+    sheet bridge-61 right eta=0.345 g8=  94.39 resid=15.654 rg=0.1658 m8= 192.72 mret=  41.58 rm=0.2158 deliv=False
+    sheet bridge-62 left  eta=0.265 g8=  72.47 resid=12.019 rg=0.1658 m8= 192.72 mret=  41.58 rm=0.2158 deliv=False
+    sheet bridge-62 right eta=0.735 g8= 200.73 resid=33.291 rg=0.1658 m8= 192.72 mret=  41.58 rm=0.2158 deliv=False
+RATED rated-21 left  status=confirm  pairs=30 med_dG=   1.446 uS mad= 0.376 calonly=   1.143 gapdmax=0.0 bias_ok=True k=[1.67, -1.01]
+   -> 确认: |median signed delta|=1.446 µS <= 6.0
+RATED rated-21 right status=confirm  pairs=13 med_dG=   1.424 uS mad= 0.373 calonly=   1.161 gapdmax=0.0 bias_ok=True k=[1.67, -1.01]
+   -> 确认: |median signed delta|=1.424 µS <= 6.0
+RATED rated-22 left  status=reject   pairs=30 med_dG=  14.943 uS mad= 0.412 calonly=  11.799 gapdmax=0.0 bias_ok=True k=[1.67, -1.01]
+   -> 退回: |median signed delta|=14.943 µS > 6.0
+RATED rated-22 right status=reject   pairs=13 med_dG=  14.938 uS mad= 0.416 calonly=  12.180 gapdmax=0.0 bias_ok=True k=[1.67, -1.01]
+   -> 退回: |median signed delta|=14.938 µS > 6.0
+Traceback (most recent call last):
+  File "/workspace/analysis/scripts/explore_pairs.py", line 71, in <module>
+    print(f"RATED {name} {z:5s} status={r['status']:8s} pairs={r['paired_origins']:2d} "
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported format string passed to NoneType.__format__

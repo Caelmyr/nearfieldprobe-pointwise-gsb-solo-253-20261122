@@ -1,0 +1,5 @@
+[pair] run-calibration: run-11 + run-12
+[pair] bridge-install-2x: bridge-21 + bridge-22
+[pair] bridge-install-6x: bridge-61 + bridge-62
+[rated] six independent packages x two zones
+[done] 285.4s; outputs in /workspace/analysis/out

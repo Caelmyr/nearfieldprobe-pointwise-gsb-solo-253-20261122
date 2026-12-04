@@ -1,0 +1,1946 @@
+{
+ "run-11": [
+  {
+   "frequency_ghz": 2.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.03056805575714534,
+     -0.0008416088522883345
+    ],
+    "source_match": [
+     -0.16136828636926853,
+     0.037992245223184645
+    ],
+    "tracking": [
+     0.650795384357657,
+     0.29647644049712846
+    ]
+   },
+   "reference_rms": 8.344006265993128e-06,
+   "condition_number": 4.108834391066389,
+   "witness_max_abs_gamma_error": 2.8116009451258064e-05,
+   "witness_pass": true,
+   "approach_scale": 0.7741321897589396,
+   "approach_decay_um": 0.7106239097378289,
+   "approach_stray_uS": [
+    0.5062847686192535,
+    11.177134810070076
+   ],
+   "approach_rms_uS": 0.4115585904611032,
+   "approach_witness_max_error_uS": 0.5600587742698601,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 3.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.030162397298500097,
+     0.004159202186014822
+    ],
+    "source_match": [
+     -0.15463710451938756,
+     0.0603050598441372
+    ],
+    "tracking": [
+     0.7502587903864455,
+     0.17365170611958064
+    ]
+   },
+   "reference_rms": 8.974381007641884e-06,
+   "condition_number": 3.819554624564357,
+   "witness_max_abs_gamma_error": 1.3746662616279176e-05,
+   "witness_pass": true,
+   "approach_scale": 0.7943577522823916,
+   "approach_decay_um": 0.6876389866708105,
+   "approach_stray_uS": [
+    0.6819438997314334,
+    15.963054349129658
+   ],
+   "approach_rms_uS": 0.39905519178002485,
+   "approach_witness_max_error_uS": 0.4884145730985653,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 5.0,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.02801182351283423,
+     0.011360664793031475
+    ],
+    "source_match": [
+     -0.13896999918287245,
+     0.09146140130082553
+    ],
+    "tracking": [
+     0.830761021684363,
+     -0.060386336565701734
+    ]
+   },
+   "reference_rms": 9.514408734150146e-06,
+   "condition_number": 3.792084610181858,
+   "witness_max_abs_gamma_error": 1.7721342165352403e-05,
+   "witness_pass": true,
+   "approach_scale": 0.829865246690529,
+   "approach_decay_um": 0.6497522574430991,
+   "approach_stray_uS": [
+    0.6494938368456679,
+    22.499339870567987
+   ],
+   "approach_rms_uS": 0.40963161161281325,
+   "approach_witness_max_error_uS": 0.44525186871728106,
+   "approach_witness_pass": true,
+   "approach_training_points": 23
+  },
+  {
+   "frequency_ghz": 6.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.024117001345751468,
+     0.017783193120784222
+    ],
+    "source_match": [
+     -0.11715555522705734,
+     0.11864601302525674
+    ],
+    "tracking": [
+     0.8219119526879971,
+     -0.321196945257273
+    ]
+   },
+   "reference_rms": 6.3632532110967645e-06,
+   "condition_number": 3.741832129102649,
+   "witness_max_abs_gamma_error": 1.6667184049808886e-05,
+   "witness_pass": true,
+   "approach_scale": 0.8648546977705095,
+   "approach_decay_um": 0.6137799104012016,
+   "approach_stray_uS": [
+    0.42111235230846283,
+    29.127733313136766
+   ],
+   "approach_rms_uS": 0.321585624404375,
+   "approach_witness_max_error_uS": 0.33037928477142453,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 8.0,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.018722552372332807,
+     0.02301913405775632
+    ],
+    "source_match": [
+     -0.090114362845862,
+     0.14071608252622025
+    ],
+    "tracking": [
+     0.7225446615480633,
+     -0.5754262696923089
+    ]
+   },
+   "reference_rms": 6.918275683790078e-06,
+   "condition_number": 3.63486593125697,
+   "witness_max_abs_gamma_error": 1.4598085730858203e-05,
+   "witness_pass": true,
+   "approach_scale": 0.8997510861774095,
+   "approach_decay_um": 0.5765891510461245,
+   "approach_stray_uS": [
+    0.35142005556647504,
+    36.2540587275353
+   ],
+   "approach_rms_uS": 0.3420560229523198,
+   "approach_witness_max_error_uS": 0.35151013888746596,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  }
+ ],
+ "run-12": [
+  {
+   "frequency_ghz": 2.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.030568839322609207,
+     -0.0008348488537655819
+    ],
+    "source_match": [
+     -0.16136404835418544,
+     0.03799769266849207
+    ],
+    "tracking": [
+     0.6507824900341941,
+     0.29647244830175673
+    ]
+   },
+   "reference_rms": 1.7943761167752644e-06,
+   "condition_number": 3.8012594595463365,
+   "witness_max_abs_gamma_error": 1.2705972139705367e-05,
+   "witness_pass": true,
+   "approach_scale": 0.7725714626221815,
+   "approach_decay_um": 0.7101471577666537,
+   "approach_stray_uS": [
+    0.4704629525882778,
+    11.639459639631724
+   ],
+   "approach_rms_uS": 0.4451022150006782,
+   "approach_witness_max_error_uS": 0.42530340424110735,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 3.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.030159557283065658,
+     0.004160909050205015
+    ],
+    "source_match": [
+     -0.1546656581464454,
+     0.06028296247606474
+    ],
+    "tracking": [
+     0.7502414513363601,
+     0.1736568817205831
+    ]
+   },
+   "reference_rms": 7.905308385901876e-06,
+   "condition_number": 3.5385314484200947,
+   "witness_max_abs_gamma_error": 1.0441294563687038e-05,
+   "witness_pass": true,
+   "approach_scale": 0.7959611277326312,
+   "approach_decay_um": 0.6905211035200194,
+   "approach_stray_uS": [
+    0.1291980448969562,
+    15.673765443184271
+   ],
+   "approach_rms_uS": 0.3343606894848993,
+   "approach_witness_max_error_uS": 0.39827309815215717,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 5.0,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.028018083512467828,
+     0.011367018859688237
+    ],
+    "source_match": [
+     -0.13897548716941566,
+     0.09144701646412914
+    ],
+    "tracking": [
+     0.8307502226880387,
+     -0.060366490993279634
+    ]
+   },
+   "reference_rms": 6.298115810358854e-06,
+   "condition_number": 3.5740972773237507,
+   "witness_max_abs_gamma_error": 5.446349152112011e-06,
+   "witness_pass": true,
+   "approach_scale": 0.8300222784000846,
+   "approach_decay_um": 0.6496047943210801,
+   "approach_stray_uS": [
+    0.518682119968642,
+    22.677226371616047
+   ],
+   "approach_rms_uS": 0.31482212853913166,
+   "approach_witness_max_error_uS": 0.3776808117381722,
+   "approach_witness_pass": true,
+   "approach_training_points": 23
+  },
+  {
+   "frequency_ghz": 6.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.02412176143738841,
+     0.01777871603084078
+    ],
+    "source_match": [
+     -0.11716704603934947,
+     0.11863863590920631
+    ],
+    "tracking": [
+     0.8219141150490893,
+     -0.32118194244259796
+    ]
+   },
+   "reference_rms": 1.0437869129019676e-05,
+   "condition_number": 3.4412085982410563,
+   "witness_max_abs_gamma_error": 2.6861045439593293e-05,
+   "witness_pass": true,
+   "approach_scale": 0.8648357689847926,
+   "approach_decay_um": 0.6133186431945263,
+   "approach_stray_uS": [
+    0.4756920833112354,
+    29.10670168655063
+   ],
+   "approach_rms_uS": 0.28464845641722275,
+   "approach_witness_max_error_uS": 0.374312137275105,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 8.0,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.01872328630972017,
+     0.02301804053508157
+    ],
+    "source_match": [
+     -0.09011288608524354,
+     0.14070690403657293
+    ],
+    "tracking": [
+     0.7225451345226067,
+     -0.5754319096835807
+    ]
+   },
+   "reference_rms": 5.696542400216386e-06,
+   "condition_number": 3.3785492290265173,
+   "witness_max_abs_gamma_error": 3.879034127805442e-06,
+   "witness_pass": true,
+   "approach_scale": 0.8995503999376786,
+   "approach_decay_um": 0.5754304413870749,
+   "approach_stray_uS": [
+    0.4784748215452095,
+    36.23724802913051
+   ],
+   "approach_rms_uS": 0.30092078300262676,
+   "approach_witness_max_error_uS": 0.4692581184928419,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  }
+ ],
+ "bridge-21": [
+  {
+   "frequency_ghz": 2.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.030553847405722537,
+     -0.000845618312105314
+    ],
+    "source_match": [
+     -0.16133969383647384,
+     0.03800056531179702
+    ],
+    "tracking": [
+     0.6507922943736478,
+     0.2964687104001128
+    ]
+   },
+   "reference_rms": 8.628815648463212e-06,
+   "condition_number": 3.6970890290098968,
+   "witness_max_abs_gamma_error": 2.176583857643879e-05,
+   "witness_pass": true,
+   "approach_scale": 0.7712637968835595,
+   "approach_decay_um": 0.7117981482452794,
+   "approach_stray_uS": [
+    0.40687914044748996,
+    11.415227000088612
+   ],
+   "approach_rms_uS": 0.4317215379584363,
+   "approach_witness_max_error_uS": 0.6394845951536524,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 3.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.03016788405886122,
+     0.004159738561424005
+    ],
+    "source_match": [
+     -0.15468010344671002,
+     0.060298787599892545
+    ],
+    "tracking": [
+     0.7502501357000625,
+     0.17365899051066494
+    ]
+   },
+   "reference_rms": 1.4607129654239897e-05,
+   "condition_number": 3.635569728975726,
+   "witness_max_abs_gamma_error": 1.7734222654948288e-05,
+   "witness_pass": true,
+   "approach_scale": 0.7949725799431795,
+   "approach_decay_um": 0.6889016537312428,
+   "approach_stray_uS": [
+    0.32249216431937683,
+    15.843388361759267
+   ],
+   "approach_rms_uS": 0.3936058233524441,
+   "approach_witness_max_error_uS": 0.8348944398059099,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 5.0,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.028003482784145436,
+     0.011353395274695754
+    ],
+    "source_match": [
+     -0.13896564349361784,
+     0.09145723060602418
+    ],
+    "tracking": [
+     0.8307588144091795,
+     -0.06037682471570424
+    ]
+   },
+   "reference_rms": 3.799064502635904e-06,
+   "condition_number": 3.4857385347795478,
+   "witness_max_abs_gamma_error": 1.8858188054901683e-05,
+   "witness_pass": true,
+   "approach_scale": 0.8297435979167468,
+   "approach_decay_um": 0.6504069446740163,
+   "approach_stray_uS": [
+    0.45036873404217487,
+    22.372220072308497
+   ],
+   "approach_rms_uS": 0.2995990187706406,
+   "approach_witness_max_error_uS": 0.5344269950001417,
+   "approach_witness_pass": true,
+   "approach_training_points": 23
+  },
+  {
+   "frequency_ghz": 6.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.024128068374731578,
+     0.017788216787669217
+    ],
+    "source_match": [
+     -0.11717880582731588,
+     0.11864286683812575
+    ],
+    "tracking": [
+     0.8218935702466892,
+     -0.32117386353732646
+    ]
+   },
+   "reference_rms": 8.775849336445988e-06,
+   "condition_number": 3.6549459579711026,
+   "witness_max_abs_gamma_error": 1.5092026592749077e-05,
+   "witness_pass": true,
+   "approach_scale": 0.865001092112076,
+   "approach_decay_um": 0.6127039538148562,
+   "approach_stray_uS": [
+    -0.013131623742713856,
+    29.47053304353707
+   ],
+   "approach_rms_uS": 0.2463346090585896,
+   "approach_witness_max_error_uS": 0.5563954468187898,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 8.0,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.018721588054471158,
+     0.023017243960462244
+    ],
+    "source_match": [
+     -0.09011726162413736,
+     0.14070647083538956
+    ],
+    "tracking": [
+     0.7225369122393553,
+     -0.5754283357893012
+    ]
+   },
+   "reference_rms": 6.77906581290369e-06,
+   "condition_number": 3.4072710930326813,
+   "witness_max_abs_gamma_error": 1.637759207870764e-05,
+   "witness_pass": true,
+   "approach_scale": 0.8997002214621599,
+   "approach_decay_um": 0.5762853662531796,
+   "approach_stray_uS": [
+    0.26448587464197654,
+    36.03844579568536
+   ],
+   "approach_rms_uS": 0.28056504138054256,
+   "approach_witness_max_error_uS": 0.27660944136432564,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  }
+ ],
+ "bridge-22": [
+  {
+   "frequency_ghz": 2.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.03056375488923801,
+     -0.0008366545695040143
+    ],
+    "source_match": [
+     -0.16136941722868875,
+     0.03798837608963579
+    ],
+    "tracking": [
+     0.6507989728805587,
+     0.29647547647189393
+    ]
+   },
+   "reference_rms": 5.201049910114094e-06,
+   "condition_number": 3.7756592839910135,
+   "witness_max_abs_gamma_error": 1.9684483436641593e-05,
+   "witness_pass": true,
+   "approach_scale": 0.7700992999273663,
+   "approach_decay_um": 0.7146674101912665,
+   "approach_stray_uS": [
+    0.373462028264082,
+    11.388603687830171
+   ],
+   "approach_rms_uS": 0.38912617005934397,
+   "approach_witness_max_error_uS": 0.6850272519763041,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 3.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.03016993075401484,
+     0.00416435332038376
+    ],
+    "source_match": [
+     -0.15466785240221104,
+     0.06028764004038717
+    ],
+    "tracking": [
+     0.7502629432448393,
+     0.17365629107735522
+    ]
+   },
+   "reference_rms": 6.925086146629008e-06,
+   "condition_number": 3.4960180708357353,
+   "witness_max_abs_gamma_error": 1.14872208366434e-05,
+   "witness_pass": true,
+   "approach_scale": 0.7954176049733548,
+   "approach_decay_um": 0.6873297702553595,
+   "approach_stray_uS": [
+    0.6770497622162233,
+    15.680878345943022
+   ],
+   "approach_rms_uS": 0.4029035516409833,
+   "approach_witness_max_error_uS": 0.5210996159907262,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 5.0,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.02802396953102585,
+     0.01135817634901503
+    ],
+    "source_match": [
+     -0.13899873073658742,
+     0.09145822588822994
+    ],
+    "tracking": [
+     0.8307507614837844,
+     -0.06035857477681781
+    ]
+   },
+   "reference_rms": 1.1091266715561669e-05,
+   "condition_number": 3.640633809538909,
+   "witness_max_abs_gamma_error": 1.4108152246616033e-05,
+   "witness_pass": true,
+   "approach_scale": 0.8296306211663093,
+   "approach_decay_um": 0.6502860135333062,
+   "approach_stray_uS": [
+    0.31558083946862975,
+    22.72972632465461
+   ],
+   "approach_rms_uS": 0.3322453643180784,
+   "approach_witness_max_error_uS": 0.545998749581231,
+   "approach_witness_pass": true,
+   "approach_training_points": 23
+  },
+  {
+   "frequency_ghz": 6.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.024117363049475756,
+     0.017778047432712316
+    ],
+    "source_match": [
+     -0.11715646909892419,
+     0.11866938781542291
+    ],
+    "tracking": [
+     0.8219237481446185,
+     -0.3211897671429675
+    ]
+   },
+   "reference_rms": 2.79622854369096e-06,
+   "condition_number": 3.423151991323725,
+   "witness_max_abs_gamma_error": 1.2839407303261248e-05,
+   "witness_pass": true,
+   "approach_scale": 0.8647351783461947,
+   "approach_decay_um": 0.6125896902438092,
+   "approach_stray_uS": [
+    0.5017687501133813,
+    29.560412342080173
+   ],
+   "approach_rms_uS": 0.2743812918814878,
+   "approach_witness_max_error_uS": 0.23722777590987756,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 8.0,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.018713381896652087,
+     0.023008233681606417
+    ],
+    "source_match": [
+     -0.0901303233797216,
+     0.14074192211088832
+    ],
+    "tracking": [
+     0.7225553627343426,
+     -0.5754264728534101
+    ]
+   },
+   "reference_rms": 1.2421060683360421e-05,
+   "condition_number": 3.460944895541907,
+   "witness_max_abs_gamma_error": 1.5467972377987428e-05,
+   "witness_pass": true,
+   "approach_scale": 0.899549072170903,
+   "approach_decay_um": 0.5761887737493958,
+   "approach_stray_uS": [
+    0.2880467585791957,
+    36.45505912647854
+   ],
+   "approach_rms_uS": 0.23581209736632788,
+   "approach_witness_max_error_uS": 0.3829524374180251,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  }
+ ],
+ "bridge-61": [
+  {
+   "frequency_ghz": 2.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.030558529884054726,
+     -0.0008310899033567904
+    ],
+    "source_match": [
+     -0.16136105214471985,
+     0.037973583445795156
+    ],
+    "tracking": [
+     0.6507879991323087,
+     0.29646813139597955
+    ]
+   },
+   "reference_rms": 7.65258696008883e-06,
+   "condition_number": 4.008868671654286,
+   "witness_max_abs_gamma_error": 1.0131612307539444e-05,
+   "witness_pass": true,
+   "approach_scale": 0.771608342745585,
+   "approach_decay_um": 0.711006911929924,
+   "approach_stray_uS": [
+    0.3920432216479668,
+    11.427452362203642
+   ],
+   "approach_rms_uS": 0.42379181910938724,
+   "approach_witness_max_error_uS": 0.7080672337121485,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 3.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.030167894104066107,
+     0.004168596923880138
+    ],
+    "source_match": [
+     -0.154678166409971,
+     0.06028188520011718
+    ],
+    "tracking": [
+     0.7502509532578747,
+     0.17365988857164485
+    ]
+   },
+   "reference_rms": 6.3720887722527875e-06,
+   "condition_number": 3.6058494245428663,
+   "witness_max_abs_gamma_error": 2.002402167434547e-06,
+   "witness_pass": true,
+   "approach_scale": 0.7953642154074769,
+   "approach_decay_um": 0.6864019339233539,
+   "approach_stray_uS": [
+    0.35948161550595187,
+    15.917905645047556
+   ],
+   "approach_rms_uS": 0.33843327583520605,
+   "approach_witness_max_error_uS": 0.6059164878473877,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 5.0,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.028006381788978386,
+     0.01137482370042419
+    ],
+    "source_match": [
+     -0.1389775246388183,
+     0.09143188439726979
+    ],
+    "tracking": [
+     0.8307508812376359,
+     -0.06038191627900841
+    ]
+   },
+   "reference_rms": 1.1473903341735943e-05,
+   "condition_number": 3.4843807245912917,
+   "witness_max_abs_gamma_error": 1.4534034372125251e-05,
+   "witness_pass": true,
+   "approach_scale": 0.8299985802407146,
+   "approach_decay_um": 0.6491008612281947,
+   "approach_stray_uS": [
+    0.31891743183615784,
+    22.49542263746397
+   ],
+   "approach_rms_uS": 0.3892539073003691,
+   "approach_witness_max_error_uS": 0.5810257475292026,
+   "approach_witness_pass": true,
+   "approach_training_points": 23
+  },
+  {
+   "frequency_ghz": 6.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.024102326340278507,
+     0.01778113889525576
+    ],
+    "source_match": [
+     -0.11713899194623356,
+     0.11868327569714177
+    ],
+    "tracking": [
+     0.8219182249563655,
+     -0.321193765631392
+    ]
+   },
+   "reference_rms": 4.7254914843919644e-06,
+   "condition_number": 3.567300362810642,
+   "witness_max_abs_gamma_error": 1.6084789278201387e-05,
+   "witness_pass": true,
+   "approach_scale": 0.864809669176376,
+   "approach_decay_um": 0.6127045549503161,
+   "approach_stray_uS": [
+    0.5067081675155518,
+    29.657471032909974
+   ],
+   "approach_rms_uS": 0.30134586786178347,
+   "approach_witness_max_error_uS": 0.5570811869459062,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 8.0,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.018725313823934667,
+     0.02301595607270014
+    ],
+    "source_match": [
+     -0.09013041631336749,
+     0.14071611824021552
+    ],
+    "tracking": [
+     0.7225535858812417,
+     -0.5754271360552264
+    ]
+   },
+   "reference_rms": 7.025763118312144e-06,
+   "condition_number": 3.495421749319571,
+   "witness_max_abs_gamma_error": 1.6008580589937126e-05,
+   "witness_pass": true,
+   "approach_scale": 0.8995964052056353,
+   "approach_decay_um": 0.5753875170060724,
+   "approach_stray_uS": [
+    0.3712126511045252,
+    36.36937427594375
+   ],
+   "approach_rms_uS": 0.29937251036800866,
+   "approach_witness_max_error_uS": 0.483713957470294,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  }
+ ],
+ "bridge-62": [
+  {
+   "frequency_ghz": 2.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.030563626364036225,
+     -0.0008373026809095641
+    ],
+    "source_match": [
+     -0.16136696077373952,
+     0.037977332404607045
+    ],
+    "tracking": [
+     0.6507941395514697,
+     0.2964698927287162
+    ]
+   },
+   "reference_rms": 9.078967391176856e-06,
+   "condition_number": 3.9578541178925364,
+   "witness_max_abs_gamma_error": 1.638170922592452e-05,
+   "witness_pass": true,
+   "approach_scale": 0.7735961343766907,
+   "approach_decay_um": 0.709456661424904,
+   "approach_stray_uS": [
+    0.33830599998708283,
+    11.21706660216365
+   ],
+   "approach_rms_uS": 0.40743427327869197,
+   "approach_witness_max_error_uS": 0.46111218222115574,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 3.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.030168411434963266,
+     0.004156635913377886
+    ],
+    "source_match": [
+     -0.1546490269971058,
+     0.06029529254308
+    ],
+    "tracking": [
+     0.7502573043607358,
+     0.1736568303457529
+    ]
+   },
+   "reference_rms": 3.305825816329015e-06,
+   "condition_number": 3.482252065722445,
+   "witness_max_abs_gamma_error": 1.1841088497111819e-05,
+   "witness_pass": true,
+   "approach_scale": 0.7963487422722875,
+   "approach_decay_um": 0.6846969352850231,
+   "approach_stray_uS": [
+    0.7475383654004628,
+    15.72671259996857
+   ],
+   "approach_rms_uS": 0.39828628762236135,
+   "approach_witness_max_error_uS": 0.5178544698343044,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 5.0,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.028016463372343217,
+     0.011358439092778018
+    ],
+    "source_match": [
+     -0.13899790060660067,
+     0.09145977378112075
+    ],
+    "tracking": [
+     0.8307516514777954,
+     -0.06036698894627041
+    ]
+   },
+   "reference_rms": 9.683033679127645e-06,
+   "condition_number": 3.465005291848297,
+   "witness_max_abs_gamma_error": 1.5195445921545728e-05,
+   "witness_pass": true,
+   "approach_scale": 0.83015724547432,
+   "approach_decay_um": 0.6504082657465505,
+   "approach_stray_uS": [
+    0.16011569296227782,
+    22.729324792451138
+   ],
+   "approach_rms_uS": 0.317088073213845,
+   "approach_witness_max_error_uS": 0.5003404265844374,
+   "approach_witness_pass": true,
+   "approach_training_points": 23
+  },
+  {
+   "frequency_ghz": 6.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.024126062815958065,
+     0.01779736903476069
+    ],
+    "source_match": [
+     -0.11715649102883952,
+     0.11862126746209356
+    ],
+    "tracking": [
+     0.8219025895636393,
+     -0.3211899531415154
+    ]
+   },
+   "reference_rms": 1.565825228804444e-05,
+   "condition_number": 3.522006208725816,
+   "witness_max_abs_gamma_error": 8.40699202417293e-06,
+   "witness_pass": true,
+   "approach_scale": 0.8649027363908516,
+   "approach_decay_um": 0.6127030481181587,
+   "approach_stray_uS": [
+    0.3204235817744934,
+    29.311949456728257
+   ],
+   "approach_rms_uS": 0.42729396562255756,
+   "approach_witness_max_error_uS": 0.32029832202723213,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 8.0,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.018722476598630165,
+     0.023010632096468888
+    ],
+    "source_match": [
+     -0.09013453366269292,
+     0.14071329429187512
+    ],
+    "tracking": [
+     0.7225457430718649,
+     -0.5754183257778094
+    ]
+   },
+   "reference_rms": 8.696024859639398e-06,
+   "condition_number": 3.4091149886358894,
+   "witness_max_abs_gamma_error": 1.6703908516471888e-05,
+   "witness_pass": true,
+   "approach_scale": 0.9000846138787963,
+   "approach_decay_um": 0.5757138953999249,
+   "approach_stray_uS": [
+    0.29225761689956226,
+    36.22883159561775
+   ],
+   "approach_rms_uS": 0.2828995768494503,
+   "approach_witness_max_error_uS": 0.5081323237022131,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  }
+ ],
+ "rated-21": [
+  {
+   "frequency_ghz": 2.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.03056144417866527,
+     -0.0008462742931206472
+    ],
+    "source_match": [
+     -0.16135066144787025,
+     0.038006294660889006
+    ],
+    "tracking": [
+     0.6507892339729292,
+     0.2964800287903531
+    ]
+   },
+   "reference_rms": 9.340982278463398e-06,
+   "condition_number": 3.8895565587581427,
+   "witness_max_abs_gamma_error": 2.2213192279809285e-05,
+   "witness_pass": true,
+   "approach_scale": 0.7725564317228608,
+   "approach_decay_um": 0.711857116592074,
+   "approach_stray_uS": [
+    0.4381902015045786,
+    11.535603811406558
+   ],
+   "approach_rms_uS": 0.49106466646998187,
+   "approach_witness_max_error_uS": 0.5376815380892224,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 3.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.03017275988834887,
+     0.004154411094855319
+    ],
+    "source_match": [
+     -0.15466563416608275,
+     0.06029519935935529
+    ],
+    "tracking": [
+     0.7502531308229162,
+     0.17365758066691625
+    ]
+   },
+   "reference_rms": 7.090890808688638e-06,
+   "condition_number": 3.62267294275245,
+   "witness_max_abs_gamma_error": 6.6941155766153565e-06,
+   "witness_pass": true,
+   "approach_scale": 0.7949656802329057,
+   "approach_decay_um": 0.687616343143018,
+   "approach_stray_uS": [
+    0.5770664988090032,
+    15.629746495745175
+   ],
+   "approach_rms_uS": 0.3747527242339691,
+   "approach_witness_max_error_uS": 0.4050632843345927,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 5.0,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.028017718164936124,
+     0.01136194232323002
+    ],
+    "source_match": [
+     -0.1389827274579491,
+     0.09144648266202171
+    ],
+    "tracking": [
+     0.8307496236238447,
+     -0.06037340993464307
+    ]
+   },
+   "reference_rms": 8.658554196825378e-06,
+   "condition_number": 3.4761015467211176,
+   "witness_max_abs_gamma_error": 9.115274079371703e-06,
+   "witness_pass": true,
+   "approach_scale": 0.8298802650527657,
+   "approach_decay_um": 0.6491085633053548,
+   "approach_stray_uS": [
+    0.486598429062888,
+    22.59143530646289
+   ],
+   "approach_rms_uS": 0.28099007053831754,
+   "approach_witness_max_error_uS": 0.6729469713903168,
+   "approach_witness_pass": true,
+   "approach_training_points": 23
+  },
+  {
+   "frequency_ghz": 6.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.024114416571164792,
+     0.01778215391663166
+    ],
+    "source_match": [
+     -0.11716174073368751,
+     0.11866570563448298
+    ],
+    "tracking": [
+     0.8219142113890907,
+     -0.3211770194939025
+    ]
+   },
+   "reference_rms": 4.409429161103272e-06,
+   "condition_number": 3.395976543532324,
+   "witness_max_abs_gamma_error": 1.7406878869577435e-05,
+   "witness_pass": true,
+   "approach_scale": 0.8642102174108471,
+   "approach_decay_um": 0.6135214298130931,
+   "approach_stray_uS": [
+    0.3128744210909731,
+    29.759277888053685
+   ],
+   "approach_rms_uS": 0.38083030206633955,
+   "approach_witness_max_error_uS": 0.6359721215675915,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 8.0,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.018723904094219975,
+     0.023017244851701684
+    ],
+    "source_match": [
+     -0.09012162574645477,
+     0.14070262178782744
+    ],
+    "tracking": [
+     0.7225338437290544,
+     -0.5754356040223009
+    ]
+   },
+   "reference_rms": 6.200180458593772e-06,
+   "condition_number": 3.4244491365690943,
+   "witness_max_abs_gamma_error": 8.562956813125323e-06,
+   "witness_pass": true,
+   "approach_scale": 0.899930340794485,
+   "approach_decay_um": 0.5760534882330597,
+   "approach_stray_uS": [
+    0.2786818231688096,
+    35.88569628590755
+   ],
+   "approach_rms_uS": 0.2831601066794937,
+   "approach_witness_max_error_uS": 0.2661822564821999,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  }
+ ],
+ "rated-22": [
+  {
+   "frequency_ghz": 2.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.03056144417866527,
+     -0.0008462742931206472
+    ],
+    "source_match": [
+     -0.16135066144787025,
+     0.038006294660889006
+    ],
+    "tracking": [
+     0.6507892339729292,
+     0.2964800287903531
+    ]
+   },
+   "reference_rms": 9.340982278463398e-06,
+   "condition_number": 3.8895565587581427,
+   "witness_max_abs_gamma_error": 2.2213192279809285e-05,
+   "witness_pass": true,
+   "approach_scale": 0.7725564317228608,
+   "approach_decay_um": 0.711857116592074,
+   "approach_stray_uS": [
+    0.4381902015045786,
+    11.535603811406558
+   ],
+   "approach_rms_uS": 0.49106466646998187,
+   "approach_witness_max_error_uS": 0.5376815380892224,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 3.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.03017275988834887,
+     0.004154411094855319
+    ],
+    "source_match": [
+     -0.15466563416608275,
+     0.06029519935935529
+    ],
+    "tracking": [
+     0.7502531308229162,
+     0.17365758066691625
+    ]
+   },
+   "reference_rms": 7.090890808688638e-06,
+   "condition_number": 3.62267294275245,
+   "witness_max_abs_gamma_error": 6.6941155766153565e-06,
+   "witness_pass": true,
+   "approach_scale": 0.7949656802329057,
+   "approach_decay_um": 0.687616343143018,
+   "approach_stray_uS": [
+    0.5770664988090032,
+    15.629746495745175
+   ],
+   "approach_rms_uS": 0.3747527242339691,
+   "approach_witness_max_error_uS": 0.4050632843345927,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 5.0,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.028017718164936124,
+     0.01136194232323002
+    ],
+    "source_match": [
+     -0.1389827274579491,
+     0.09144648266202171
+    ],
+    "tracking": [
+     0.8307496236238447,
+     -0.06037340993464307
+    ]
+   },
+   "reference_rms": 8.658554196825378e-06,
+   "condition_number": 3.4761015467211176,
+   "witness_max_abs_gamma_error": 9.115274079371703e-06,
+   "witness_pass": true,
+   "approach_scale": 0.8298802650527657,
+   "approach_decay_um": 0.6491085633053548,
+   "approach_stray_uS": [
+    0.486598429062888,
+    22.59143530646289
+   ],
+   "approach_rms_uS": 0.28099007053831754,
+   "approach_witness_max_error_uS": 0.6729469713903168,
+   "approach_witness_pass": true,
+   "approach_training_points": 23
+  },
+  {
+   "frequency_ghz": 6.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.024114416571164792,
+     0.01778215391663166
+    ],
+    "source_match": [
+     -0.11716174073368751,
+     0.11866570563448298
+    ],
+    "tracking": [
+     0.8219142113890907,
+     -0.3211770194939025
+    ]
+   },
+   "reference_rms": 4.409429161103272e-06,
+   "condition_number": 3.395976543532324,
+   "witness_max_abs_gamma_error": 1.7406878869577435e-05,
+   "witness_pass": true,
+   "approach_scale": 0.8642102174108471,
+   "approach_decay_um": 0.6135214298130931,
+   "approach_stray_uS": [
+    0.3128744210909731,
+    29.759277888053685
+   ],
+   "approach_rms_uS": 0.38083030206633955,
+   "approach_witness_max_error_uS": 0.6359721215675915,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 8.0,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.018723904094219975,
+     0.023017244851701684
+    ],
+    "source_match": [
+     -0.09012162574645477,
+     0.14070262178782744
+    ],
+    "tracking": [
+     0.7225338437290544,
+     -0.5754356040223009
+    ]
+   },
+   "reference_rms": 6.200180458593772e-06,
+   "condition_number": 3.4244491365690943,
+   "witness_max_abs_gamma_error": 8.562956813125323e-06,
+   "witness_pass": true,
+   "approach_scale": 0.899930340794485,
+   "approach_decay_um": 0.5760534882330597,
+   "approach_stray_uS": [
+    0.2786818231688096,
+    35.88569628590755
+   ],
+   "approach_rms_uS": 0.2831601066794937,
+   "approach_witness_max_error_uS": 0.2661822564821999,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  }
+ ],
+ "rated-23": [
+  {
+   "frequency_ghz": 2.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.03056144417866527,
+     -0.0008462742931206472
+    ],
+    "source_match": [
+     -0.16135066144787025,
+     0.038006294660889006
+    ],
+    "tracking": [
+     0.6507892339729292,
+     0.2964800287903531
+    ]
+   },
+   "reference_rms": 9.340982278463398e-06,
+   "condition_number": 3.8895565587581427,
+   "witness_max_abs_gamma_error": 2.2213192279809285e-05,
+   "witness_pass": true,
+   "approach_scale": 0.7725564317228608,
+   "approach_decay_um": 0.711857116592074,
+   "approach_stray_uS": [
+    0.4381902015045786,
+    11.535603811406558
+   ],
+   "approach_rms_uS": 0.49106466646998187,
+   "approach_witness_max_error_uS": 0.5376815380892224,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 3.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.03017275988834887,
+     0.004154411094855319
+    ],
+    "source_match": [
+     -0.15466563416608275,
+     0.06029519935935529
+    ],
+    "tracking": [
+     0.7502531308229162,
+     0.17365758066691625
+    ]
+   },
+   "reference_rms": 7.090890808688638e-06,
+   "condition_number": 3.62267294275245,
+   "witness_max_abs_gamma_error": 6.6941155766153565e-06,
+   "witness_pass": true,
+   "approach_scale": 0.7949656802329057,
+   "approach_decay_um": 0.687616343143018,
+   "approach_stray_uS": [
+    0.5770664988090032,
+    15.629746495745175
+   ],
+   "approach_rms_uS": 0.3747527242339691,
+   "approach_witness_max_error_uS": 0.4050632843345927,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 5.0,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.028017718164936124,
+     0.01136194232323002
+    ],
+    "source_match": [
+     -0.1389827274579491,
+     0.09144648266202171
+    ],
+    "tracking": [
+     0.8307496236238447,
+     -0.06037340993464307
+    ]
+   },
+   "reference_rms": 8.658554196825378e-06,
+   "condition_number": 3.4761015467211176,
+   "witness_max_abs_gamma_error": 9.115274079371703e-06,
+   "witness_pass": true,
+   "approach_scale": 0.8298802650527657,
+   "approach_decay_um": 0.6491085633053548,
+   "approach_stray_uS": [
+    0.486598429062888,
+    22.59143530646289
+   ],
+   "approach_rms_uS": 0.28099007053831754,
+   "approach_witness_max_error_uS": 0.6729469713903168,
+   "approach_witness_pass": true,
+   "approach_training_points": 23
+  },
+  {
+   "frequency_ghz": 6.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.024114416571164792,
+     0.01778215391663166
+    ],
+    "source_match": [
+     -0.11716174073368751,
+     0.11866570563448298
+    ],
+    "tracking": [
+     0.8219142113890907,
+     -0.3211770194939025
+    ]
+   },
+   "reference_rms": 4.409429161103272e-06,
+   "condition_number": 3.395976543532324,
+   "witness_max_abs_gamma_error": 1.7406878869577435e-05,
+   "witness_pass": true,
+   "approach_scale": 0.8642102174108471,
+   "approach_decay_um": 0.6135214298130931,
+   "approach_stray_uS": [
+    0.3128744210909731,
+    29.759277888053685
+   ],
+   "approach_rms_uS": 0.38083030206633955,
+   "approach_witness_max_error_uS": 0.6359721215675915,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 8.0,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.018723904094219975,
+     0.023017244851701684
+    ],
+    "source_match": [
+     -0.09012162574645477,
+     0.14070262178782744
+    ],
+    "tracking": [
+     0.7225338437290544,
+     -0.5754356040223009
+    ]
+   },
+   "reference_rms": 6.200180458593772e-06,
+   "condition_number": 3.4244491365690943,
+   "witness_max_abs_gamma_error": 8.562956813125323e-06,
+   "witness_pass": true,
+   "approach_scale": 0.899930340794485,
+   "approach_decay_um": 0.5760534882330597,
+   "approach_stray_uS": [
+    0.2786818231688096,
+    35.88569628590755
+   ],
+   "approach_rms_uS": 0.2831601066794937,
+   "approach_witness_max_error_uS": 0.2661822564821999,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  }
+ ],
+ "rated-61": [
+  {
+   "frequency_ghz": 2.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.030558785265761525,
+     -0.0008414511106801158
+    ],
+    "source_match": [
+     -0.16136219503543128,
+     0.037992024993854956
+    ],
+    "tracking": [
+     0.6507936675499552,
+     0.2964753311690852
+    ]
+   },
+   "reference_rms": 7.518318062438036e-06,
+   "condition_number": 4.203127263801458,
+   "witness_max_abs_gamma_error": 2.2768476271444988e-05,
+   "witness_pass": true,
+   "approach_scale": 0.7714933326806336,
+   "approach_decay_um": 0.7176774162036741,
+   "approach_stray_uS": [
+    0.3352033890063345,
+    11.179686876395262
+   ],
+   "approach_rms_uS": 0.3704838020321762,
+   "approach_witness_max_error_uS": 0.7260230725957609,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 3.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.030169065267433317,
+     0.004164095196992088
+    ],
+    "source_match": [
+     -0.15465385537222964,
+     0.06027128779431862
+    ],
+    "tracking": [
+     0.7502442275811518,
+     0.17365553404065656
+    ]
+   },
+   "reference_rms": 1.0581850621709916e-05,
+   "condition_number": 3.5037429285271386,
+   "witness_max_abs_gamma_error": 1.3320582944998174e-05,
+   "witness_pass": true,
+   "approach_scale": 0.7955781652671222,
+   "approach_decay_um": 0.6840863127789839,
+   "approach_stray_uS": [
+    0.4692360864251065,
+    15.731302190503163
+   ],
+   "approach_rms_uS": 0.4159400410311802,
+   "approach_witness_max_error_uS": 0.8266415890771008,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 5.0,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.02800955455253172,
+     0.011360018113216262
+    ],
+    "source_match": [
+     -0.13896562540144486,
+     0.09145797596357874
+    ],
+    "tracking": [
+     0.830762199485434,
+     -0.060368664809214594
+    ]
+   },
+   "reference_rms": 4.8879981116799846e-06,
+   "condition_number": 3.444302804731319,
+   "witness_max_abs_gamma_error": 1.786569881990228e-05,
+   "witness_pass": true,
+   "approach_scale": 0.8296245974547141,
+   "approach_decay_um": 0.6501780475318963,
+   "approach_stray_uS": [
+    0.6148601288523059,
+    22.668211212875306
+   ],
+   "approach_rms_uS": 0.294816756385916,
+   "approach_witness_max_error_uS": 0.4807521692541181,
+   "approach_witness_pass": true,
+   "approach_training_points": 23
+  },
+  {
+   "frequency_ghz": 6.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.024111971847253385,
+     0.01779117658228003
+    ],
+    "source_match": [
+     -0.11712326534977224,
+     0.1186520901190703
+    ],
+    "tracking": [
+     0.8219038978482148,
+     -0.3212087014301677
+    ]
+   },
+   "reference_rms": 6.429016787845951e-06,
+   "condition_number": 3.4483854817704787,
+   "witness_max_abs_gamma_error": 2.4548645904725907e-05,
+   "witness_pass": true,
+   "approach_scale": 0.8651157954169818,
+   "approach_decay_um": 0.6129948458458124,
+   "approach_stray_uS": [
+    0.6445034070151789,
+    29.115522337678737
+   ],
+   "approach_rms_uS": 0.33566087344732587,
+   "approach_witness_max_error_uS": 0.33282684592341916,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 8.0,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.01871184685430091,
+     0.023014440295143594
+    ],
+    "source_match": [
+     -0.09010091090655498,
+     0.1407344060330652
+    ],
+    "tracking": [
+     0.7225475621611821,
+     -0.5754430293136706
+    ]
+   },
+   "reference_rms": 6.824224198689607e-06,
+   "condition_number": 3.5382511282195135,
+   "witness_max_abs_gamma_error": 2.2357409885737486e-05,
+   "witness_pass": true,
+   "approach_scale": 0.8999328071599093,
+   "approach_decay_um": 0.5757047387012074,
+   "approach_stray_uS": [
+    0.7061484893087059,
+    36.249084380730814
+   ],
+   "approach_rms_uS": 0.24394861993144873,
+   "approach_witness_max_error_uS": 0.23231210772173555,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  }
+ ],
+ "rated-62": [
+  {
+   "frequency_ghz": 2.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.030558785265761525,
+     -0.0008414511106801158
+    ],
+    "source_match": [
+     -0.16136219503543128,
+     0.037992024993854956
+    ],
+    "tracking": [
+     0.6507936675499552,
+     0.2964753311690852
+    ]
+   },
+   "reference_rms": 7.518318062438036e-06,
+   "condition_number": 4.203127263801458,
+   "witness_max_abs_gamma_error": 2.2768476271444988e-05,
+   "witness_pass": true,
+   "approach_scale": 0.7714933326806336,
+   "approach_decay_um": 0.7176774162036741,
+   "approach_stray_uS": [
+    0.3352033890063345,
+    11.179686876395262
+   ],
+   "approach_rms_uS": 0.3704838020321762,
+   "approach_witness_max_error_uS": 0.7260230725957609,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 3.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.030169065267433317,
+     0.004164095196992088
+    ],
+    "source_match": [
+     -0.15465385537222964,
+     0.06027128779431862
+    ],
+    "tracking": [
+     0.7502442275811518,
+     0.17365553404065656
+    ]
+   },
+   "reference_rms": 1.0581850621709916e-05,
+   "condition_number": 3.5037429285271386,
+   "witness_max_abs_gamma_error": 1.3320582944998174e-05,
+   "witness_pass": true,
+   "approach_scale": 0.7955781652671222,
+   "approach_decay_um": 0.6840863127789839,
+   "approach_stray_uS": [
+    0.4692360864251065,
+    15.731302190503163
+   ],
+   "approach_rms_uS": 0.4159400410311802,
+   "approach_witness_max_error_uS": 0.8266415890771008,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 5.0,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.02800955455253172,
+     0.011360018113216262
+    ],
+    "source_match": [
+     -0.13896562540144486,
+     0.09145797596357874
+    ],
+    "tracking": [
+     0.830762199485434,
+     -0.060368664809214594
+    ]
+   },
+   "reference_rms": 4.8879981116799846e-06,
+   "condition_number": 3.444302804731319,
+   "witness_max_abs_gamma_error": 1.786569881990228e-05,
+   "witness_pass": true,
+   "approach_scale": 0.8296245974547141,
+   "approach_decay_um": 0.6501780475318963,
+   "approach_stray_uS": [
+    0.6148601288523059,
+    22.668211212875306
+   ],
+   "approach_rms_uS": 0.294816756385916,
+   "approach_witness_max_error_uS": 0.4807521692541181,
+   "approach_witness_pass": true,
+   "approach_training_points": 23
+  },
+  {
+   "frequency_ghz": 6.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.024111971847253385,
+     0.01779117658228003
+    ],
+    "source_match": [
+     -0.11712326534977224,
+     0.1186520901190703
+    ],
+    "tracking": [
+     0.8219038978482148,
+     -0.3212087014301677
+    ]
+   },
+   "reference_rms": 6.429016787845951e-06,
+   "condition_number": 3.4483854817704787,
+   "witness_max_abs_gamma_error": 2.4548645904725907e-05,
+   "witness_pass": true,
+   "approach_scale": 0.8651157954169818,
+   "approach_decay_um": 0.6129948458458124,
+   "approach_stray_uS": [
+    0.6445034070151789,
+    29.115522337678737
+   ],
+   "approach_rms_uS": 0.33566087344732587,
+   "approach_witness_max_error_uS": 0.33282684592341916,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 8.0,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.01871184685430091,
+     0.023014440295143594
+    ],
+    "source_match": [
+     -0.09010091090655498,
+     0.1407344060330652
+    ],
+    "tracking": [
+     0.7225475621611821,
+     -0.5754430293136706
+    ]
+   },
+   "reference_rms": 6.824224198689607e-06,
+   "condition_number": 3.5382511282195135,
+   "witness_max_abs_gamma_error": 2.2357409885737486e-05,
+   "witness_pass": true,
+   "approach_scale": 0.8999328071599093,
+   "approach_decay_um": 0.5757047387012074,
+   "approach_stray_uS": [
+    0.7061484893087059,
+    36.249084380730814
+   ],
+   "approach_rms_uS": 0.24394861993144873,
+   "approach_witness_max_error_uS": 0.23231210772173555,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  }
+ ],
+ "rated-63": [
+  {
+   "frequency_ghz": 2.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.030558785265761525,
+     -0.0008414511106801158
+    ],
+    "source_match": [
+     -0.16136219503543128,
+     0.037992024993854956
+    ],
+    "tracking": [
+     0.6507936675499552,
+     0.2964753311690852
+    ]
+   },
+   "reference_rms": 7.518318062438036e-06,
+   "condition_number": 4.203127263801458,
+   "witness_max_abs_gamma_error": 2.2768476271444988e-05,
+   "witness_pass": true,
+   "approach_scale": 0.7714933326806336,
+   "approach_decay_um": 0.7176774162036741,
+   "approach_stray_uS": [
+    0.3352033890063345,
+    11.179686876395262
+   ],
+   "approach_rms_uS": 0.3704838020321762,
+   "approach_witness_max_error_uS": 0.7260230725957609,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 3.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.030169065267433317,
+     0.004164095196992088
+    ],
+    "source_match": [
+     -0.15465385537222964,
+     0.06027128779431862
+    ],
+    "tracking": [
+     0.7502442275811518,
+     0.17365553404065656
+    ]
+   },
+   "reference_rms": 1.0581850621709916e-05,
+   "condition_number": 3.5037429285271386,
+   "witness_max_abs_gamma_error": 1.3320582944998174e-05,
+   "witness_pass": true,
+   "approach_scale": 0.7955781652671222,
+   "approach_decay_um": 0.6840863127789839,
+   "approach_stray_uS": [
+    0.4692360864251065,
+    15.731302190503163
+   ],
+   "approach_rms_uS": 0.4159400410311802,
+   "approach_witness_max_error_uS": 0.8266415890771008,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 5.0,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.02800955455253172,
+     0.011360018113216262
+    ],
+    "source_match": [
+     -0.13896562540144486,
+     0.09145797596357874
+    ],
+    "tracking": [
+     0.830762199485434,
+     -0.060368664809214594
+    ]
+   },
+   "reference_rms": 4.8879981116799846e-06,
+   "condition_number": 3.444302804731319,
+   "witness_max_abs_gamma_error": 1.786569881990228e-05,
+   "witness_pass": true,
+   "approach_scale": 0.8296245974547141,
+   "approach_decay_um": 0.6501780475318963,
+   "approach_stray_uS": [
+    0.6148601288523059,
+    22.668211212875306
+   ],
+   "approach_rms_uS": 0.294816756385916,
+   "approach_witness_max_error_uS": 0.4807521692541181,
+   "approach_witness_pass": true,
+   "approach_training_points": 23
+  },
+  {
+   "frequency_ghz": 6.5,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.024111971847253385,
+     0.01779117658228003
+    ],
+    "source_match": [
+     -0.11712326534977224,
+     0.1186520901190703
+    ],
+    "tracking": [
+     0.8219038978482148,
+     -0.3212087014301677
+    ]
+   },
+   "reference_rms": 6.429016787845951e-06,
+   "condition_number": 3.4483854817704787,
+   "witness_max_abs_gamma_error": 2.4548645904725907e-05,
+   "witness_pass": true,
+   "approach_scale": 0.8651157954169818,
+   "approach_decay_um": 0.6129948458458124,
+   "approach_stray_uS": [
+    0.6445034070151789,
+    29.115522337678737
+   ],
+   "approach_rms_uS": 0.33566087344732587,
+   "approach_witness_max_error_uS": 0.33282684592341916,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  },
+  {
+   "frequency_ghz": 8.0,
+   "directivity_uS?": null,
+   "port_terms": {
+    "directivity": [
+     0.01871184685430091,
+     0.023014440295143594
+    ],
+    "source_match": [
+     -0.09010091090655498,
+     0.1407344060330652
+    ],
+    "tracking": [
+     0.7225475621611821,
+     -0.5754430293136706
+    ]
+   },
+   "reference_rms": 6.824224198689607e-06,
+   "condition_number": 3.5382511282195135,
+   "witness_max_abs_gamma_error": 2.2357409885737486e-05,
+   "witness_pass": true,
+   "approach_scale": 0.8999328071599093,
+   "approach_decay_um": 0.5757047387012074,
+   "approach_stray_uS": [
+    0.7061484893087059,
+    36.249084380730814
+   ],
+   "approach_rms_uS": 0.24394861993144873,
+   "approach_witness_max_error_uS": 0.23231210772173555,
+   "approach_witness_pass": true,
+   "approach_training_points": 24
+  }
+ ]
+}

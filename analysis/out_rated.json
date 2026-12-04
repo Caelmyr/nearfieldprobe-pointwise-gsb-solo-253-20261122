@@ -1,0 +1,1436 @@
+{
+ "rated-21": {
+  "left": {
+   "package_title": "rated-21",
+   "zone": "left",
+   "frequency_ghz": 5.0,
+   "coefficient_register": [
+    1.67,
+    -1.01
+   ],
+   "coefficient_source": "independent readback of the unit shared bridge register",
+   "rated_control_readings": [
+    {
+     "actual_bias_V": 1.0,
+     "prior_bias_V": 0.6,
+     "sweep": "rated-rising"
+    },
+    {
+     "actual_bias_V": 1.0,
+     "prior_bias_V": 1.4,
+     "sweep": "rated-falling"
+    }
+   ],
+   "workcard_rated_bias_V": 1.0,
+   "bias_verified_against_card": true,
+   "sweep_rising_index": 0,
+   "sweep_falling_index": 1,
+   "gap_tolerance_um": 0.001,
+   "paired_origins": 30,
+   "min_pairs_required": 4,
+   "pair_coordinates_zero_based": [
+    [
+     19,
+     16
+    ],
+    [
+     20,
+     16
+    ],
+    [
+     21,
+     16
+    ],
+    [
+     22,
+     16
+    ],
+    [
+     23,
+     16
+    ],
+    [
+     19,
+     17
+    ],
+    [
+     20,
+     17
+    ],
+    [
+     21,
+     17
+    ],
+    [
+     22,
+     17
+    ],
+    [
+     23,
+     17
+    ],
+    [
+     19,
+     18
+    ],
+    [
+     20,
+     18
+    ],
+    [
+     21,
+     18
+    ],
+    [
+     22,
+     18
+    ],
+    [
+     23,
+     18
+    ],
+    [
+     19,
+     19
+    ],
+    [
+     20,
+     19
+    ],
+    [
+     21,
+     19
+    ],
+    [
+     22,
+     19
+    ],
+    [
+     23,
+     19
+    ],
+    [
+     19,
+     20
+    ],
+    [
+     20,
+     20
+    ],
+    [
+     21,
+     20
+    ],
+    [
+     22,
+     20
+    ],
+    [
+     23,
+     20
+    ],
+    [
+     19,
+     21
+    ],
+    [
+     20,
+     21
+    ],
+    [
+     21,
+     21
+    ],
+    [
+     22,
+     21
+    ],
+    [
+     23,
+     21
+    ]
+   ],
+   "gap_diff_max_um": 0.0,
+   "gap_rising_median_um": 0.14991058590186584,
+   "gap_falling_median_um": 0.14991058590186584,
+   "signed_delta_conductance_uS": {
+    "orientation": "rated-falling minus rated-rising (high-prior approach minus low-prior approach)",
+    "per_pair": [
+     1.3803989911265262,
+     1.6964651429242679,
+     0.6792305342092675,
+     1.58996494824558,
+     2.0719315589746827,
+     1.4040131020254591,
+     1.7188708659097642,
+     1.6000157940734425,
+     1.4205905112173411,
+     0.8397187280423282,
+     1.6125727370135223,
+     1.0038269202736956,
+     1.3810961858018516,
+     1.6032120000519967,
+     1.3173970500721737,
+     1.714451663039199,
+     1.9170476313603615,
+     0.900803642125453,
+     1.4519805125405014,
+     1.3637073153306005,
+     1.3798681257828775,
+     1.439554122996924,
+     2.1074832402719323,
+     1.7381320679969576,
+     2.0475232815956304,
+     1.5132481455839297,
+     1.1121402318124183,
+     1.1897943646003455,
+     1.8495051368941233,
+     1.0916906512621836
+    ],
+    "median": 1.4457673177687127,
+    "mean": 1.4712078401051778,
+    "mad": 0.37559504797152365,
+    "min": 0.6792305342092675,
+    "max": 2.1074832402719323
+   },
+   "calibrated_admittance_only_delta_median_uS": 1.143369809193819,
+   "median_limit_uS": 6.0,
+   "status": "confirm",
+   "decision": "确认: |median signed delta|=1.446 µS <= 6.0"
+  },
+  "right": {
+   "package_title": "rated-21",
+   "zone": "right",
+   "frequency_ghz": 5.0,
+   "coefficient_register": [
+    1.67,
+    -1.01
+   ],
+   "coefficient_source": "independent readback of the unit shared bridge register",
+   "rated_control_readings": [
+    {
+     "actual_bias_V": 1.0,
+     "prior_bias_V": 0.6,
+     "sweep": "rated-rising"
+    },
+    {
+     "actual_bias_V": 1.0,
+     "prior_bias_V": 1.4,
+     "sweep": "rated-falling"
+    }
+   ],
+   "workcard_rated_bias_V": 1.0,
+   "bias_verified_against_card": true,
+   "sweep_rising_index": 0,
+   "sweep_falling_index": 1,
+   "gap_tolerance_um": 0.001,
+   "paired_origins": 13,
+   "min_pairs_required": 4,
+   "pair_coordinates_zero_based": [
+    [
+     43,
+     24
+    ],
+    [
+     45,
+     24
+    ],
+    [
+     46,
+     24
+    ],
+    [
+     43,
+     25
+    ],
+    [
+     45,
+     25
+    ],
+    [
+     46,
+     25
+    ],
+    [
+     46,
+     26
+    ],
+    [
+     43,
+     27
+    ],
+    [
+     45,
+     27
+    ],
+    [
+     46,
+     27
+    ],
+    [
+     44,
+     28
+    ],
+    [
+     45,
+     28
+    ],
+    [
+     46,
+     28
+    ]
+   ],
+   "gap_diff_max_um": 0.0,
+   "gap_rising_median_um": 0.08109574782096574,
+   "gap_falling_median_um": 0.08109574782096574,
+   "signed_delta_conductance_uS": {
+    "orientation": "rated-falling minus rated-rising (high-prior approach minus low-prior approach)",
+    "per_pair": [
+     1.456815228417213,
+     0.9803178333531548,
+     1.5854317259973527,
+     1.740117348581009,
+     1.1721186259564433,
+     2.0473898473291,
+     1.7563757043258192,
+     0.9808432846313622,
+     1.3830357388678465,
+     1.2520510147638504,
+     1.7102002078765963,
+     1.2004305958016062,
+     1.423804638384098
+    ],
+    "median": 1.423804638384098,
+    "mean": 1.437610138021958,
+    "mad": 0.3731496820252409,
+    "min": 0.9803178333531548,
+    "max": 2.0473898473291
+   },
+   "calibrated_admittance_only_delta_median_uS": 1.1605353138722727,
+   "median_limit_uS": 6.0,
+   "status": "confirm",
+   "decision": "确认: |median signed delta|=1.424 µS <= 6.0"
+  }
+ },
+ "rated-22": {
+  "left": {
+   "package_title": "rated-22",
+   "zone": "left",
+   "frequency_ghz": 5.0,
+   "coefficient_register": [
+    1.67,
+    -1.01
+   ],
+   "coefficient_source": "independent readback of the unit shared bridge register",
+   "rated_control_readings": [
+    {
+     "actual_bias_V": 1.0,
+     "prior_bias_V": 0.6,
+     "sweep": "rated-rising"
+    },
+    {
+     "actual_bias_V": 1.0,
+     "prior_bias_V": 1.4,
+     "sweep": "rated-falling"
+    }
+   ],
+   "workcard_rated_bias_V": 1.0,
+   "bias_verified_against_card": true,
+   "sweep_rising_index": 0,
+   "sweep_falling_index": 1,
+   "gap_tolerance_um": 0.001,
+   "paired_origins": 30,
+   "min_pairs_required": 4,
+   "pair_coordinates_zero_based": [
+    [
+     19,
+     16
+    ],
+    [
+     20,
+     16
+    ],
+    [
+     21,
+     16
+    ],
+    [
+     22,
+     16
+    ],
+    [
+     23,
+     16
+    ],
+    [
+     19,
+     17
+    ],
+    [
+     20,
+     17
+    ],
+    [
+     21,
+     17
+    ],
+    [
+     22,
+     17
+    ],
+    [
+     23,
+     17
+    ],
+    [
+     19,
+     18
+    ],
+    [
+     20,
+     18
+    ],
+    [
+     21,
+     18
+    ],
+    [
+     22,
+     18
+    ],
+    [
+     23,
+     18
+    ],
+    [
+     19,
+     19
+    ],
+    [
+     20,
+     19
+    ],
+    [
+     21,
+     19
+    ],
+    [
+     22,
+     19
+    ],
+    [
+     23,
+     19
+    ],
+    [
+     19,
+     20
+    ],
+    [
+     20,
+     20
+    ],
+    [
+     21,
+     20
+    ],
+    [
+     22,
+     20
+    ],
+    [
+     23,
+     20
+    ],
+    [
+     19,
+     21
+    ],
+    [
+     20,
+     21
+    ],
+    [
+     21,
+     21
+    ],
+    [
+     22,
+     21
+    ],
+    [
+     23,
+     21
+    ]
+   ],
+   "gap_diff_max_um": 0.0,
+   "gap_rising_median_um": 0.14991058590186584,
+   "gap_falling_median_um": 0.14991058590186584,
+   "signed_delta_conductance_uS": {
+    "orientation": "rated-falling minus rated-rising (high-prior approach minus low-prior approach)",
+    "per_pair": [
+     14.902390549386269,
+     15.23838338210939,
+     14.175298832627988,
+     15.089517045953528,
+     15.546782378671878,
+     14.924716695708355,
+     15.2145885397548,
+     15.078135175487432,
+     14.946863831194321,
+     14.369207789507556,
+     15.17171828745586,
+     14.503791778677396,
+     14.911621929756336,
+     15.119407419550072,
+     14.813996976213105,
+     15.230373774450044,
+     15.417940613689439,
+     14.418264086592586,
+     14.91579072940479,
+     14.845162239345115,
+     14.892981250024462,
+     14.939112367115257,
+     15.597195715459037,
+     15.277395071990753,
+     15.559106021550576,
+     14.983005981040975,
+     14.63815019987618,
+     14.65825963375508,
+     15.37362008182211,
+     14.594678196558533
+    ],
+    "median": 14.942988099154789,
+    "mean": 14.978248552490975,
+    "mad": 0.41240661801759265,
+    "min": 14.175298832627988,
+    "max": 15.597195715459037
+   },
+   "calibrated_admittance_only_delta_median_uS": 11.79874258410907,
+   "median_limit_uS": 6.0,
+   "status": "reject",
+   "decision": "退回: |median signed delta|=14.943 µS > 6.0"
+  },
+  "right": {
+   "package_title": "rated-22",
+   "zone": "right",
+   "frequency_ghz": 5.0,
+   "coefficient_register": [
+    1.67,
+    -1.01
+   ],
+   "coefficient_source": "independent readback of the unit shared bridge register",
+   "rated_control_readings": [
+    {
+     "actual_bias_V": 1.0,
+     "prior_bias_V": 0.6,
+     "sweep": "rated-rising"
+    },
+    {
+     "actual_bias_V": 1.0,
+     "prior_bias_V": 1.4,
+     "sweep": "rated-falling"
+    }
+   ],
+   "workcard_rated_bias_V": 1.0,
+   "bias_verified_against_card": true,
+   "sweep_rising_index": 0,
+   "sweep_falling_index": 1,
+   "gap_tolerance_um": 0.001,
+   "paired_origins": 13,
+   "min_pairs_required": 4,
+   "pair_coordinates_zero_based": [
+    [
+     43,
+     24
+    ],
+    [
+     45,
+     24
+    ],
+    [
+     46,
+     24
+    ],
+    [
+     43,
+     25
+    ],
+    [
+     45,
+     25
+    ],
+    [
+     46,
+     25
+    ],
+    [
+     46,
+     26
+    ],
+    [
+     43,
+     27
+    ],
+    [
+     45,
+     27
+    ],
+    [
+     46,
+     27
+    ],
+    [
+     44,
+     28
+    ],
+    [
+     45,
+     28
+    ],
+    [
+     46,
+     28
+    ]
+   ],
+   "gap_diff_max_um": 0.0,
+   "gap_rising_median_um": 0.08109574782096574,
+   "gap_falling_median_um": 0.08109574782096574,
+   "signed_delta_conductance_uS": {
+    "orientation": "rated-falling minus rated-rising (high-prior approach minus low-prior approach)",
+    "per_pair": [
+     14.974319841836234,
+     14.478942011162303,
+     15.088538376524895,
+     15.243863428323635,
+     14.657731555653498,
+     15.56777212763302,
+     15.2444844661905,
+     14.505176002472183,
+     14.908959994180947,
+     14.762488209915261,
+     15.220668730766022,
+     14.69350802697491,
+     14.938498819083321
+    ],
+    "median": 14.938498819083321,
+    "mean": 14.944996276208979,
+    "mad": 0.4162655447610553,
+    "min": 14.478942011162303,
+    "max": 15.56777212763302
+   },
+   "calibrated_admittance_only_delta_median_uS": 12.179781673397255,
+   "median_limit_uS": 6.0,
+   "status": "reject",
+   "decision": "退回: |median signed delta|=14.938 µS > 6.0"
+  }
+ },
+ "rated-23": {
+  "left": {
+   "package_title": "rated-23",
+   "zone": "left",
+   "frequency_ghz": 5.0,
+   "coefficient_register": [
+    1.67,
+    -1.01
+   ],
+   "coefficient_source": "independent readback of the unit shared bridge register",
+   "rated_control_readings": [
+    {
+     "actual_bias_V": 1.0,
+     "prior_bias_V": 0.6,
+     "sweep": "rated-rising"
+    },
+    {
+     "actual_bias_V": 1.0,
+     "prior_bias_V": 1.4,
+     "sweep": "rated-falling"
+    }
+   ],
+   "workcard_rated_bias_V": 1.0,
+   "bias_verified_against_card": true,
+   "sweep_rising_index": 0,
+   "sweep_falling_index": 1,
+   "gap_tolerance_um": 0.001,
+   "paired_origins": 0,
+   "min_pairs_required": 4,
+   "pair_coordinates_zero_based": [],
+   "gap_diff_max_um": null,
+   "gap_rising_median_um": null,
+   "gap_falling_median_um": null,
+   "signed_delta_conductance_uS": {
+    "orientation": "rated-falling minus rated-rising (high-prior approach minus low-prior approach)",
+    "per_pair": [],
+    "median": null,
+    "mean": null,
+    "mad": null,
+    "min": null,
+    "max": null
+   },
+   "calibrated_admittance_only_delta_median_uS": null,
+   "median_limit_uS": 6.0,
+   "status": "pending",
+   "reason": "insufficient paired supported origins or missing bias ledger; necessary state/pairing support missing -> supplement",
+   "decision": "待补 (pending)"
+  },
+  "right": {
+   "package_title": "rated-23",
+   "zone": "right",
+   "frequency_ghz": 5.0,
+   "coefficient_register": [
+    1.67,
+    -1.01
+   ],
+   "coefficient_source": "independent readback of the unit shared bridge register",
+   "rated_control_readings": [
+    {
+     "actual_bias_V": 1.0,
+     "prior_bias_V": 0.6,
+     "sweep": "rated-rising"
+    },
+    {
+     "actual_bias_V": 1.0,
+     "prior_bias_V": 1.4,
+     "sweep": "rated-falling"
+    }
+   ],
+   "workcard_rated_bias_V": 1.0,
+   "bias_verified_against_card": true,
+   "sweep_rising_index": 0,
+   "sweep_falling_index": 1,
+   "gap_tolerance_um": 0.001,
+   "paired_origins": 0,
+   "min_pairs_required": 4,
+   "pair_coordinates_zero_based": [],
+   "gap_diff_max_um": null,
+   "gap_rising_median_um": null,
+   "gap_falling_median_um": null,
+   "signed_delta_conductance_uS": {
+    "orientation": "rated-falling minus rated-rising (high-prior approach minus low-prior approach)",
+    "per_pair": [],
+    "median": null,
+    "mean": null,
+    "mad": null,
+    "min": null,
+    "max": null
+   },
+   "calibrated_admittance_only_delta_median_uS": null,
+   "median_limit_uS": 6.0,
+   "status": "pending",
+   "reason": "insufficient paired supported origins or missing bias ledger; necessary state/pairing support missing -> supplement",
+   "decision": "待补 (pending)"
+  }
+ },
+ "rated-61": {
+  "left": {
+   "package_title": "rated-61",
+   "zone": "left",
+   "frequency_ghz": 5.0,
+   "coefficient_register": [
+    2.21,
+    -1.09
+   ],
+   "coefficient_source": "independent readback of the unit shared bridge register",
+   "rated_control_readings": [
+    {
+     "actual_bias_V": 1.0,
+     "prior_bias_V": 0.6,
+     "sweep": "rated-rising"
+    },
+    {
+     "actual_bias_V": 1.0,
+     "prior_bias_V": 1.4,
+     "sweep": "rated-falling"
+    }
+   ],
+   "workcard_rated_bias_V": 1.0,
+   "bias_verified_against_card": true,
+   "sweep_rising_index": 0,
+   "sweep_falling_index": 1,
+   "gap_tolerance_um": 0.001,
+   "paired_origins": 30,
+   "min_pairs_required": 4,
+   "pair_coordinates_zero_based": [
+    [
+     19,
+     16
+    ],
+    [
+     20,
+     16
+    ],
+    [
+     21,
+     16
+    ],
+    [
+     22,
+     16
+    ],
+    [
+     23,
+     16
+    ],
+    [
+     19,
+     17
+    ],
+    [
+     20,
+     17
+    ],
+    [
+     21,
+     17
+    ],
+    [
+     22,
+     17
+    ],
+    [
+     23,
+     17
+    ],
+    [
+     19,
+     18
+    ],
+    [
+     20,
+     18
+    ],
+    [
+     21,
+     18
+    ],
+    [
+     22,
+     18
+    ],
+    [
+     23,
+     18
+    ],
+    [
+     19,
+     19
+    ],
+    [
+     20,
+     19
+    ],
+    [
+     21,
+     19
+    ],
+    [
+     22,
+     19
+    ],
+    [
+     23,
+     19
+    ],
+    [
+     19,
+     20
+    ],
+    [
+     20,
+     20
+    ],
+    [
+     21,
+     20
+    ],
+    [
+     22,
+     20
+    ],
+    [
+     23,
+     20
+    ],
+    [
+     19,
+     21
+    ],
+    [
+     20,
+     21
+    ],
+    [
+     21,
+     21
+    ],
+    [
+     22,
+     21
+    ],
+    [
+     23,
+     21
+    ]
+   ],
+   "gap_diff_max_um": 0.0,
+   "gap_rising_median_um": 0.1482425336563577,
+   "gap_falling_median_um": 0.1482425336563577,
+   "signed_delta_conductance_uS": {
+    "orientation": "rated-falling minus rated-rising (high-prior approach minus low-prior approach)",
+    "per_pair": [
+     1.7645962891758984,
+     1.351255795856332,
+     1.8777468798919301,
+     1.106930982687686,
+     0.9053749979614452,
+     1.4493283404551676,
+     1.1242238313347457,
+     1.2639383896075742,
+     1.0436265823872475,
+     1.492744332128467,
+     1.4698526265968894,
+     1.235080892490572,
+     2.0578844182482214,
+     1.6052062896423536,
+     1.7960517628157788,
+     1.8971318330365534,
+     0.889097498272406,
+     1.5306514838613055,
+     1.729151664281261,
+     1.668607181635366,
+     1.5216391323304208,
+     1.5963743357914382,
+     2.3317595623623504,
+     1.8188010617061252,
+     2.3655911087348613,
+     2.0652035881310837,
+     1.8464640738392575,
+     2.223432014523951,
+     1.4441278054893587,
+     0.9591478620113207
+    ],
+    "median": 1.5635129098263718,
+    "mean": 1.5810340872429123,
+    "mad": 0.4318262897209468,
+    "min": 0.889097498272406,
+    "max": 2.3655911087348613
+   },
+   "calibrated_admittance_only_delta_median_uS": 1.2346899130152758,
+   "median_limit_uS": 6.0,
+   "status": "confirm",
+   "decision": "确认: |median signed delta|=1.564 µS <= 6.0"
+  },
+  "right": {
+   "package_title": "rated-61",
+   "zone": "right",
+   "frequency_ghz": 5.0,
+   "coefficient_register": [
+    2.21,
+    -1.09
+   ],
+   "coefficient_source": "independent readback of the unit shared bridge register",
+   "rated_control_readings": [
+    {
+     "actual_bias_V": 1.0,
+     "prior_bias_V": 0.6,
+     "sweep": "rated-rising"
+    },
+    {
+     "actual_bias_V": 1.0,
+     "prior_bias_V": 1.4,
+     "sweep": "rated-falling"
+    }
+   ],
+   "workcard_rated_bias_V": 1.0,
+   "bias_verified_against_card": true,
+   "sweep_rising_index": 0,
+   "sweep_falling_index": 1,
+   "gap_tolerance_um": 0.001,
+   "paired_origins": 12,
+   "min_pairs_required": 4,
+   "pair_coordinates_zero_based": [
+    [
+     44,
+     24
+    ],
+    [
+     45,
+     24
+    ],
+    [
+     46,
+     24
+    ],
+    [
+     45,
+     25
+    ],
+    [
+     46,
+     25
+    ],
+    [
+     44,
+     26
+    ],
+    [
+     45,
+     26
+    ],
+    [
+     46,
+     26
+    ],
+    [
+     44,
+     27
+    ],
+    [
+     45,
+     27
+    ],
+    [
+     46,
+     27
+    ],
+    [
+     46,
+     28
+    ]
+   ],
+   "gap_diff_max_um": 0.0,
+   "gap_rising_median_um": 0.08017543876659738,
+   "gap_falling_median_um": 0.08017543876659738,
+   "signed_delta_conductance_uS": {
+    "orientation": "rated-falling minus rated-rising (high-prior approach minus low-prior approach)",
+    "per_pair": [
+     1.1289838362996534,
+     1.1684219393678745,
+     0.9438380348799456,
+     2.4553421588191497,
+     1.4625935703754465,
+     1.5278721857262099,
+     1.6084127290216088,
+     1.7226457279216447,
+     1.888977077829395,
+     1.6386162062450182,
+     1.8331729791780162,
+     1.2834870849307265
+    ],
+    "median": 1.5681424573739093,
+    "mean": 1.5551969608828908,
+    "mad": 0.40748215340551586,
+    "min": 0.9438380348799456,
+    "max": 2.4553421588191497
+   },
+   "calibrated_admittance_only_delta_median_uS": 1.282217922497097,
+   "median_limit_uS": 6.0,
+   "status": "confirm",
+   "decision": "确认: |median signed delta|=1.568 µS <= 6.0"
+  }
+ },
+ "rated-62": {
+  "left": {
+   "package_title": "rated-62",
+   "zone": "left",
+   "frequency_ghz": 5.0,
+   "coefficient_register": [
+    2.21,
+    -1.09
+   ],
+   "coefficient_source": "independent readback of the unit shared bridge register",
+   "rated_control_readings": [
+    {
+     "actual_bias_V": 1.0,
+     "prior_bias_V": 0.6,
+     "sweep": "rated-rising"
+    },
+    {
+     "actual_bias_V": 1.0,
+     "prior_bias_V": 1.4,
+     "sweep": "rated-falling"
+    }
+   ],
+   "workcard_rated_bias_V": 1.0,
+   "bias_verified_against_card": true,
+   "sweep_rising_index": 0,
+   "sweep_falling_index": 1,
+   "gap_tolerance_um": 0.001,
+   "paired_origins": 30,
+   "min_pairs_required": 4,
+   "pair_coordinates_zero_based": [
+    [
+     19,
+     16
+    ],
+    [
+     20,
+     16
+    ],
+    [
+     21,
+     16
+    ],
+    [
+     22,
+     16
+    ],
+    [
+     23,
+     16
+    ],
+    [
+     19,
+     17
+    ],
+    [
+     20,
+     17
+    ],
+    [
+     21,
+     17
+    ],
+    [
+     22,
+     17
+    ],
+    [
+     23,
+     17
+    ],
+    [
+     19,
+     18
+    ],
+    [
+     20,
+     18
+    ],
+    [
+     21,
+     18
+    ],
+    [
+     22,
+     18
+    ],
+    [
+     23,
+     18
+    ],
+    [
+     19,
+     19
+    ],
+    [
+     20,
+     19
+    ],
+    [
+     21,
+     19
+    ],
+    [
+     22,
+     19
+    ],
+    [
+     23,
+     19
+    ],
+    [
+     19,
+     20
+    ],
+    [
+     20,
+     20
+    ],
+    [
+     21,
+     20
+    ],
+    [
+     22,
+     20
+    ],
+    [
+     23,
+     20
+    ],
+    [
+     19,
+     21
+    ],
+    [
+     20,
+     21
+    ],
+    [
+     21,
+     21
+    ],
+    [
+     22,
+     21
+    ],
+    [
+     23,
+     21
+    ]
+   ],
+   "gap_diff_max_um": 0.0,
+   "gap_rising_median_um": 0.1482425336563577,
+   "gap_falling_median_um": 0.1482425336563577,
+   "signed_delta_conductance_uS": {
+    "orientation": "rated-falling minus rated-rising (high-prior approach minus low-prior approach)",
+    "per_pair": [
+     15.275531678955957,
+     14.870644924378212,
+     15.378462526730203,
+     14.631282918410761,
+     14.432761307404036,
+     14.929729940152527,
+     14.635569261461825,
+     14.783101447498495,
+     14.540954488898507,
+     14.998764205344713,
+     14.977434925316345,
+     14.731783234860728,
+     15.529291993248421,
+     15.09022682875289,
+     15.293882343805365,
+     15.370732576656593,
+     14.387820573214924,
+     15.017102441280798,
+     15.21751479843013,
+     15.157778626397857,
+     15.002654612811114,
+     15.054319596052522,
+     15.852484740589205,
+     15.374544441690261,
+     15.870471866488487,
+     15.574688296001739,
+     15.356751880473979,
+     15.706335809661851,
+     14.942841248266575,
+     14.42001443715705
+    ],
+    "median": 15.03571101866666,
+    "mean": 15.080182599013066,
+    "mad": 0.4632892569931028,
+    "min": 14.387820573214924,
+    "max": 15.870471866488487
+   },
+   "calibrated_admittance_only_delta_median_uS": 11.90295615301456,
+   "median_limit_uS": 6.0,
+   "status": "reject",
+   "decision": "退回: |median signed delta|=15.036 µS > 6.0"
+  },
+  "right": {
+   "package_title": "rated-62",
+   "zone": "right",
+   "frequency_ghz": 5.0,
+   "coefficient_register": [
+    2.21,
+    -1.09
+   ],
+   "coefficient_source": "independent readback of the unit shared bridge register",
+   "rated_control_readings": [
+    {
+     "actual_bias_V": 1.0,
+     "prior_bias_V": 0.6,
+     "sweep": "rated-rising"
+    },
+    {
+     "actual_bias_V": 1.0,
+     "prior_bias_V": 1.4,
+     "sweep": "rated-falling"
+    }
+   ],
+   "workcard_rated_bias_V": 1.0,
+   "bias_verified_against_card": true,
+   "sweep_rising_index": 0,
+   "sweep_falling_index": 1,
+   "gap_tolerance_um": 0.001,
+   "paired_origins": 12,
+   "min_pairs_required": 4,
+   "pair_coordinates_zero_based": [
+    [
+     44,
+     24
+    ],
+    [
+     45,
+     24
+    ],
+    [
+     46,
+     24
+    ],
+    [
+     45,
+     25
+    ],
+    [
+     46,
+     25
+    ],
+    [
+     44,
+     26
+    ],
+    [
+     45,
+     26
+    ],
+    [
+     46,
+     26
+    ],
+    [
+     44,
+     27
+    ],
+    [
+     45,
+     27
+    ],
+    [
+     46,
+     27
+    ],
+    [
+     46,
+     28
+    ]
+   ],
+   "gap_diff_max_um": 0.0,
+   "gap_rising_median_um": 0.08017543876659738,
+   "gap_falling_median_um": 0.08017543876659738,
+   "signed_delta_conductance_uS": {
+    "orientation": "rated-falling minus rated-rising (high-prior approach minus low-prior approach)",
+    "per_pair": [
+     14.643747917879438,
+     14.671878464137137,
+     14.45793316879255,
+     15.944253605596487,
+     14.964342426210123,
+     15.045881370715449,
+     15.114830434032513,
+     15.20358644760094,
+     15.406779971028783,
+     15.152886572883745,
+     15.358727168193923,
+     14.79347686615543
+    ],
+    "median": 15.08035590237398,
+    "mean": 15.06319370110221,
+    "mad": 0.4190200489011346,
+    "min": 14.45793316879255,
+    "max": 15.944253605596487
+   },
+   "calibrated_admittance_only_delta_median_uS": 12.330788749147185,
+   "median_limit_uS": 6.0,
+   "status": "reject",
+   "decision": "退回: |median signed delta|=15.080 µS > 6.0"
+  }
+ },
+ "rated-63": {
+  "left": {
+   "package_title": "rated-63",
+   "zone": "left",
+   "frequency_ghz": 5.0,
+   "coefficient_register": [
+    2.21,
+    -1.09
+   ],
+   "coefficient_source": "independent readback of the unit shared bridge register",
+   "rated_control_readings": [
+    {
+     "actual_bias_V": 1.0,
+     "prior_bias_V": 0.6,
+     "sweep": "rated-rising"
+    },
+    {
+     "actual_bias_V": 1.0,
+     "prior_bias_V": 1.4,
+     "sweep": "rated-falling"
+    }
+   ],
+   "workcard_rated_bias_V": 1.0,
+   "bias_verified_against_card": true,
+   "sweep_rising_index": 0,
+   "sweep_falling_index": 1,
+   "gap_tolerance_um": 0.001,
+   "paired_origins": 0,
+   "min_pairs_required": 4,
+   "pair_coordinates_zero_based": [],
+   "gap_diff_max_um": null,
+   "gap_rising_median_um": null,
+   "gap_falling_median_um": null,
+   "signed_delta_conductance_uS": {
+    "orientation": "rated-falling minus rated-rising (high-prior approach minus low-prior approach)",
+    "per_pair": [],
+    "median": null,
+    "mean": null,
+    "mad": null,
+    "min": null,
+    "max": null
+   },
+   "calibrated_admittance_only_delta_median_uS": null,
+   "median_limit_uS": 6.0,
+   "status": "pending",
+   "reason": "insufficient paired supported origins or missing bias ledger; necessary state/pairing support missing -> supplement",
+   "decision": "待补 (pending)"
+  },
+  "right": {
+   "package_title": "rated-63",
+   "zone": "right",
+   "frequency_ghz": 5.0,
+   "coefficient_register": [
+    2.21,
+    -1.09
+   ],
+   "coefficient_source": "independent readback of the unit shared bridge register",
+   "rated_control_readings": [
+    {
+     "actual_bias_V": 1.0,
+     "prior_bias_V": 0.6,
+     "sweep": "rated-rising"
+    },
+    {
+     "actual_bias_V": 1.0,
+     "prior_bias_V": 1.4,
+     "sweep": "rated-falling"
+    }
+   ],
+   "workcard_rated_bias_V": 1.0,
+   "bias_verified_against_card": true,
+   "sweep_rising_index": 0,
+   "sweep_falling_index": 1,
+   "gap_tolerance_um": 0.001,
+   "paired_origins": 0,
+   "min_pairs_required": 4,
+   "pair_coordinates_zero_based": [],
+   "gap_diff_max_um": null,
+   "gap_rising_median_um": null,
+   "gap_falling_median_um": null,
+   "signed_delta_conductance_uS": {
+    "orientation": "rated-falling minus rated-rising (high-prior approach minus low-prior approach)",
+    "per_pair": [],
+    "median": null,
+    "mean": null,
+    "mad": null,
+    "min": null,
+    "max": null
+   },
+   "calibrated_admittance_only_delta_median_uS": null,
+   "median_limit_uS": 6.0,
+   "status": "pending",
+   "reason": "insufficient paired supported origins or missing bias ledger; necessary state/pairing support missing -> supplement",
+   "decision": "待补 (pending)"
+  }
+ }
+}

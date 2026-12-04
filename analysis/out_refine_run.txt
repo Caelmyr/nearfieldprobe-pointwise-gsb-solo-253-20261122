@@ -1,0 +1,48 @@
+angles 36.0 59.0
+
+=== zone left: cells run11=30 run12=30 coords equal=True
+ point: G=7.2001 Cinf=4.4917 Cm=6.4799 tau_m=0.02291 Cf=6.7207 tau_f=0.02985 RMS=0.1844
+ SE(J): {'G': 0.162, 'Cinf': 0.0088, 'Cm': 0.01119, 'tau_m': 0.0231, 'Cf': 8e-05, 'tau_f': 0.00014}
+ bootstrap CI: {}
+ guard zero continuous k=(1.67652,-1.01522) grid=[1.68, -1.02]
+ material shape k=(1.94566,-1.08912)
+   k=[1.68, -1.02]: rg=0.00302 rm=0.12311
+   k=[1.67, -1.01]: rg=0.00426 rm=0.12862
+   k=[2.21, -1.09]: rg=0.27485 rm=0.11855
+
+=== zone right: cells run11=30 run12=30 coords equal=True
+ point: G=11.3020 Cinf=3.9792 Cm=8.3658 tau_m=0.03483 Cf=8.7245 tau_f=0.01785 RMS=0.4118
+ SE(J): {'G': 0.46206, 'Cinf': 0.01667, 'Cm': 0.04743, 'tau_m': 0.03474, 'Cf': 0.0002, 'tau_f': 0.00012}
+ bootstrap CI: {}
+ guard zero continuous k=(2.21866,-1.09358) grid=[2.22, -1.09]
+ material shape k=(1.54128,-0.94754)
+   k=[2.22, -1.09]: rg=0.00155 rm=0.38331
+   k=[1.67, -1.01]: rg=0.22437 rm=0.07908
+   k=[2.21, -1.09]: rg=0.00379 rm=0.37791
+
+=== combined domain counts: {'grid_points': 60501, 'shared_all_zones_pass': 0, 'left_deliverable': 181, 'right_deliverable': 310}
+ candidates: {
+ "left": {
+  "k": [
+   1.68,
+   -1.02
+  ],
+  "rg": 0.00301712429369303,
+  "rm": 0.12310867388532142,
+  "zone_pass": true
+ },
+ "right": {
+  "k": [
+   2.22,
+   -1.09
+  ],
+  "rg": 0.0015465408873514114,
+  "rm": 0.3833145733367775,
+  "zone_pass": true
+ }
+}
+ shared all-zone pass grid points: 0
+ k=[1.67, -1.01] left: rg=0.0043 rm=0.1286 deliv=True
+ k=[1.67, -1.01] right: rg=0.2244 rm=0.0791 deliv=False
+ k=[2.21, -1.09] left: rg=0.2749 rm=0.1186 deliv=False
+ k=[2.21, -1.09] right: rg=0.0038 rm=0.3779 deliv=True

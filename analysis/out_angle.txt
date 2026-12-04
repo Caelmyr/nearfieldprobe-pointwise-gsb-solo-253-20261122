@@ -1,0 +1,17 @@
+card eta: RSS=12523.8 RMS=17.695 taus=(0.0276,0.0235) c=[12.687  4.401  6.553  8.562]
+best global offset delta=7.0 RSS=4369.2 RMS=10.451 taus=(0.0235,0.0324) c=[9.87  4.456 6.457 9.261]
+best independent angles: th36=40.0 th59=85.0 RSS=4449.0 RMS=10.546 taus=(0.0252,0.0317) c=[10.559  4.509  7.901  6.153]
+
+Model G2: shared tau pair, per-zone linear amplitudes over both passes
+  tau=(0.018,0.03) zone=left: c=[12.861  3.832  6.355  6.981] RMS=3.979
+  tau=(0.018,0.03) zone=right: c=[24.912  3.506  6.229 10.918] RMS=10.052
+  TOTAL RSS=2337.54
+  tau=(0.03,0.018) zone=left: c=[3.387 4.586 7.467 5.324] RMS=5.348
+  tau=(0.03,0.018) zone=right: c=[18.803  3.749  7.776  8.597] RMS=3.107
+  TOTAL RSS=765.09
+  tau=(0.0229,0.0299) zone=left: c=[7.184 4.491 6.479 6.726] RMS=0.185
+  tau=(0.0229,0.0299) zone=right: c=[19.138  4.132  6.434 10.579] RMS=8.571
+  TOTAL RSS=1469.89
+  tau=(0.018,0.0324) zone=left: c=[10.96   3.876  6.375  7.263] RMS=3.444
+  tau=(0.018,0.0324) zone=right: c=[21.614  3.577  6.325 11.236] RMS=10.585
+  TOTAL RSS=2478.00

@@ -1,0 +1,51 @@
+
+=== theta=36.0  etaL=0.6545 etaR=0.3455 c=cos2theta=0.3090
+ inferred Df (guard, card-weighted column):
+   f= 2.5 Df=(  -41.10,   30.57) |Df|=  51.22
+   f= 3.5 Df=(  -44.78,   61.69) |Df|=  76.23
+   f= 5.0 Df=(  -31.76,  101.45) |Df|= 106.31
+   f= 6.5 Df=(  -10.38,  135.07) |Df|= 135.47
+   f= 8.0 Df=(    8.86,  149.71) |Df|= 149.97
+ inferred B (common = G+iwCinf+Dm):
+   f= 2.5 B =(   92.96,  197.19)
+   f= 3.5 B =(  138.44,  239.93)
+   f= 5.0 B =(  193.54,  282.40)
+   f= 6.5 B =(  233.91,  308.37)
+   f= 8.0 B =(  264.55,  335.78)
+
+=== theta=59.0  etaL=0.2653 etaR=0.7347 c=cos2theta=-0.4695
+ inferred Df (guard, card-weighted column):
+   f= 2.5 Df=(   90.54,  155.51) |Df|= 179.95
+   f= 3.5 Df=(  140.01,  182.25) |Df|= 229.82
+   f= 5.0 Df=(  205.47,  197.43) |Df|= 284.95
+   f= 6.5 Df=(  259.40,  198.96) |Df|= 326.92
+   f= 8.0 Df=(  304.06,  188.14) |Df|= 357.56
+ inferred B (common = G+iwCinf+Dm):
+   f= 2.5 B =(   26.28,  142.47)
+   f= 3.5 B =(   45.22,  191.00)
+   f= 5.0 B =(   77.38,  252.69)
+   f= 6.5 B =(  105.94,  301.17)
+   f= 8.0 B =(  129.39,  343.36)
+
+=== branch cross-angle differences
+ Df36-Df59 RMS per f: [181.49 220.64 255.92 277.24 297.69]
+ B36-B59  RMS per f: [ 86.25 105.28 119.9  128.17 135.38]
+
+ fit Df36: tau=0.00400 coeffs=[3.0148] RMS=28.828
+
+ fit Df59: tau=0.03241 coeffs=[13.2036] RMS=6.351
+
+ fit B36: tau=0.03374 coeffs=[21.2495  3.8061 11.0265] RMS=1.312
+
+ fit B59: tau=0.02168 coeffs=[1.5889 4.4956 5.1361] RMS=0.584
+
+ fit Bcommon_mean: tau=0.02991 coeffs=[11.8015  4.3029  7.9289] RMS=0.734
+
+=== per-zone two-pass joint fits
+ left: G=7.200 Cinf=4.492 Cm=6.480@0.02291 Cf=6.721@0.02985 RMS=0.184
+ right: G=11.302 Cinf=3.979 Cm=8.366@0.03483 Cf=8.725@0.01785 RMS=0.412
+
+=== free-eta fit of shared two branches to 4 spectra
+ free-eta result: [ 9.9247  4.1984  2.0999  0.015  13.6066  0.0293  0.6762  0.6184  0.486
+  0.9166] RMS= 8.566774954098022
+ card etas:      [0.6545, 0.3455, 0.2653, 0.7347]

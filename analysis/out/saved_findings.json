@@ -1,0 +1,352 @@
+{
+ "library": "/workspace/analysis/library",
+ "findings": [
+  {
+   "run_id": "run-b98f5ceaed0a636846739ac4ff81",
+   "operation": "guarded-pair",
+   "capture_names": [
+    "run-11",
+    "run-12"
+   ],
+   "capture_ids": [
+    "cap-3805e90ec51f384e57a38b089307",
+    "cap-2859defe5ddc7d6ab5c855e058f3"
+   ],
+   "label": "GSB253-3 护环双支路主发现 run-11+run-12（k_write=[1.67,-1.01] 签 left）",
+   "notes": "小信号两趟(实角36/59度)各自端载校准+抬升+支持罩恢复五频导纳；每区跨两趟 Joint Debye：left 材料 G=7.20uS Cinf=4.49fF Cm=6.48fF tau_m=0.0229ns，护环 Cf=6.72fF tau_f=0.0299ns(bootstrap中位0.0300)；right 材料 G=11.30 Cinf=3.98 Cm=8.37 tau_m=0.0348，护环 Cf=8.72 tau_f=0.0179(bootstrap中位0.0179)。写域60501点中两区同时满足4%/10%为0；k=[1.67,-1.01] 使 left 护环残量0.43%、材料保留12.9%可交；right 在该k下22.4%/7.9%不可交；right 备选 k=[2.21,-1.09]。",
+   "options": {
+    "bootstrap": 0,
+    "signed_zone": "left",
+    "selected_k": [
+     1.67,
+     -1.01
+    ]
+   },
+   "evidence_zip": "/workspace/analysis/out/evidence/01-master-run-pair-guarded.evidence.zip",
+   "evidence_sha256": "27a296ac4e2a0da901ee4eeca3184f822efd96ba66f9d5174ab339a5afb22c8c",
+   "evidence_bytes": 3783087,
+   "replay_ok": true,
+   "elapsed_s": 82.1
+  },
+  {
+   "run_id": "run-f04808a129b75f803a7c8db1bfc2",
+   "operation": "guarded-pair",
+   "capture_names": [
+    "bridge-21",
+    "bridge-22"
+   ],
+   "capture_ids": [
+    "cap-f327964edf8fa13a0cf562627721",
+    "cap-ec07080a9ad759cb9963d3d9fe01"
+   ],
+   "label": "装机复核 bridge-21+22（寄存 k=[1.67,-1.01]，实角36/59）",
+   "notes": "本组自有原扫复算：寄存系数对 left 区 rg=1.02% rm=12.72% 通过可交；对 right 区 rg=22.0% rm=7.99% 不通过。两趟台账寄存系数一致。",
+   "options": {
+    "bootstrap": 0,
+    "signed_zone": "left",
+    "selected_k": [
+     1.67,
+     -1.01
+    ]
+   },
+   "evidence_zip": "/workspace/analysis/out/evidence/02-bridge-2x-registered-recheck.evidence.zip",
+   "evidence_sha256": "32bfab66c176edd4c3e737cb7e8f435f57f5614b7f8770d2a755e31f0a527dd7",
+   "evidence_bytes": 3783833,
+   "replay_ok": true,
+   "elapsed_s": 84.8
+  },
+  {
+   "run_id": "run-9a6466eaa743f46ba858a7442754",
+   "operation": "guarded-pair",
+   "capture_names": [
+    "bridge-61",
+    "bridge-62"
+   ],
+   "capture_ids": [
+    "cap-b65a8c47bf1f4e2e3b5438d1e572",
+    "cap-ca8285238aa7425f9ddd182e5344"
+   ],
+   "label": "装机复核 bridge-61+62（寄存 k=[2.21,-1.09]，实角36/59）",
+   "notes": "本组自有原扫复算：寄存系数对 right 区 rg=0.26% rm=37.8% 通过可交；对 left 区 rg=28.3% 护环不达标（材料保留11.7%勉强）。两趟台账寄存系数一致。",
+   "options": {
+    "bootstrap": 0,
+    "signed_zone": "right",
+    "selected_k": [
+     2.21,
+     -1.09
+    ]
+   },
+   "evidence_zip": "/workspace/analysis/out/evidence/03-bridge-6x-registered-recheck.evidence.zip",
+   "evidence_sha256": "ec4958f6ca2283a72510317c02fc47f61c7e88b544443bc44fd21437996b5a38",
+   "evidence_bytes": 3784138,
+   "replay_ok": true,
+   "elapsed_s": 82.1
+  },
+  {
+   "run_id": "run-789650ef3e6926c2dbfea376aa52",
+   "operation": "rated-bias",
+   "capture_names": [
+    "rated-21"
+   ],
+   "capture_ids": [
+    "cap-62565542788330db32a85e8219c9"
+   ],
+   "label": "额定偏置配对 rated-21：confirm +1.446uS(left30对)/+1.424(right13对)",
+   "notes": "用本包自己的端载校准与抬升链读5GHz导纳实部；rising 0.6->1.0V、falling 1.4->1.0V，同实测间隙(差0um)按原支持罩配对；左区30原点全配，右区仅间隙在逼近bracket内的12-13点。中位数阈值6uS。换包须按当次实读重算。",
+   "options": {
+    "zone": "left",
+    "zones": [
+     "left",
+     "right"
+    ]
+   },
+   "evidence_zip": "/workspace/analysis/out/evidence/04-rated-rated-21.evidence.zip",
+   "evidence_sha256": "286dcdef51198a25de6da81b2163e463c69b0e4ab93089f417fb009e8b68c4c6",
+   "evidence_bytes": 1294958,
+   "replay_ok": true,
+   "elapsed_s": 0.2
+  },
+  {
+   "run_id": "run-0340e5d3c912c96e84e48254307b",
+   "operation": "rated-bias",
+   "capture_names": [
+    "rated-22"
+   ],
+   "capture_ids": [
+    "cap-bb0a9631d4386959ae1cf318b3ac"
+   ],
+   "label": "额定偏置配对 rated-22：reject +14.94uS >6uS",
+   "notes": "用本包自己的端载校准与抬升链读5GHz导纳实部；rising 0.6->1.0V、falling 1.4->1.0V，同实测间隙(差0um)按原支持罩配对；左区30原点全配，右区仅间隙在逼近bracket内的12-13点。中位数阈值6uS。换包须按当次实读重算。",
+   "options": {
+    "zone": "left",
+    "zones": [
+     "left",
+     "right"
+    ]
+   },
+   "evidence_zip": "/workspace/analysis/out/evidence/04-rated-rated-22.evidence.zip",
+   "evidence_sha256": "7487e54511abf743d82f32dcf3acf2919e3bb5fd148d9d757b149866a2896d8d",
+   "evidence_bytes": 1294802,
+   "replay_ok": true,
+   "elapsed_s": 0.2
+  },
+  {
+   "run_id": "run-94a965e2b7f006f007f389c76bcb",
+   "operation": "rated-bias",
+   "capture_names": [
+    "rated-23"
+   ],
+   "capture_ids": [
+    "cap-beac17334602d6faef1219e234c6"
+   ],
+   "label": "额定偏置配对 rated-23：pending 落高扫本区支持罩缺读",
+   "notes": "用本包自己的端载校准与抬升链读5GHz导纳实部；rising 0.6->1.0V、falling 1.4->1.0V，同实测间隙(差0um)按原支持罩配对；左区30原点全配，右区仅间隙在逼近bracket内的12-13点。中位数阈值6uS。换包须按当次实读重算。",
+   "options": {
+    "zone": "left",
+    "zones": [
+     "left",
+     "right"
+    ]
+   },
+   "evidence_zip": "/workspace/analysis/out/evidence/04-rated-rated-23.evidence.zip",
+   "evidence_sha256": "fd9527474fb76e3893eb3a73688357ddb8b3372448cec7dd158a174aa15961ae",
+   "evidence_bytes": 1292892,
+   "replay_ok": true,
+   "elapsed_s": 0.2
+  },
+  {
+   "run_id": "run-ea10f9ab4a01f6f8a8a7c2b8e0d7",
+   "operation": "rated-bias",
+   "capture_names": [
+    "rated-61"
+   ],
+   "capture_ids": [
+    "cap-6fccf91a4a5b20d2dffaf1e53107"
+   ],
+   "label": "额定偏置配对 rated-61：confirm +1.564uS(left30)/+1.568(right12)",
+   "notes": "用本包自己的端载校准与抬升链读5GHz导纳实部；rising 0.6->1.0V、falling 1.4->1.0V，同实测间隙(差0um)按原支持罩配对；左区30原点全配，右区仅间隙在逼近bracket内的12-13点。中位数阈值6uS。换包须按当次实读重算。",
+   "options": {
+    "zone": "left",
+    "zones": [
+     "left",
+     "right"
+    ]
+   },
+   "evidence_zip": "/workspace/analysis/out/evidence/04-rated-rated-61.evidence.zip",
+   "evidence_sha256": "d7911764f94a1a3ed35d9dc29559e8b4f501555e0fd5cda0e8b92e0443d7870c",
+   "evidence_bytes": 1294935,
+   "replay_ok": true,
+   "elapsed_s": 0.2
+  },
+  {
+   "run_id": "run-489a50c0f472419eddb054783288",
+   "operation": "rated-bias",
+   "capture_names": [
+    "rated-62"
+   ],
+   "capture_ids": [
+    "cap-48842d5eb19f078d782839335b12"
+   ],
+   "label": "额定偏置配对 rated-62：reject +15.04uS >6uS",
+   "notes": "用本包自己的端载校准与抬升链读5GHz导纳实部；rising 0.6->1.0V、falling 1.4->1.0V，同实测间隙(差0um)按原支持罩配对；左区30原点全配，右区仅间隙在逼近bracket内的12-13点。中位数阈值6uS。换包须按当次实读重算。",
+   "options": {
+    "zone": "left",
+    "zones": [
+     "left",
+     "right"
+    ]
+   },
+   "evidence_zip": "/workspace/analysis/out/evidence/04-rated-rated-62.evidence.zip",
+   "evidence_sha256": "e0fe70cddd0f1b3ccec8745e2b84f501a342bb6ef56cd1eec7db6cece63fc0b8",
+   "evidence_bytes": 1294885,
+   "replay_ok": true,
+   "elapsed_s": 0.2
+  },
+  {
+   "run_id": "run-13cb1a0fa7c8c067568b4a136256",
+   "operation": "rated-bias",
+   "capture_names": [
+    "rated-63"
+   ],
+   "capture_ids": [
+    "cap-9a06f58fdd4b66d13326395e417a"
+   ],
+   "label": "额定偏置配对 rated-63：pending 落高扫本区支持罩缺读",
+   "notes": "用本包自己的端载校准与抬升链读5GHz导纳实部；rising 0.6->1.0V、falling 1.4->1.0V，同实测间隙(差0um)按原支持罩配对；左区30原点全配，右区仅间隙在逼近bracket内的12-13点。中位数阈值6uS。换包须按当次实读重算。",
+   "options": {
+    "zone": "left",
+    "zones": [
+     "left",
+     "right"
+    ]
+   },
+   "evidence_zip": "/workspace/analysis/out/evidence/04-rated-rated-63.evidence.zip",
+   "evidence_sha256": "2df1a10999472bc0e30ff342f3bddf5178fc3eccaef3690745e7746663c46c0e",
+   "evidence_bytes": 1292882,
+   "replay_ok": true,
+   "elapsed_s": 0.2
+  },
+  {
+   "run_id": "run-125a992ee1ebabd4ed5277bc51b0",
+   "operation": "dispersion",
+   "capture_names": [
+    "run-11"
+   ],
+   "capture_ids": [
+    "cap-3805e90ec51f384e57a38b089307"
+   ],
+   "label": "普通频散报告(原入口) run-11 区left，held=5GHz",
+   "notes": "NearFieldProbe Frequency dispersion with a held observation 原操作复算；五频自有校准/抬升恢复，5GHz留作见证频，单Debye网格选τ，30/30区单元格通过。",
+   "options": {
+    "roi": [
+     19,
+     16,
+     24,
+     22
+    ],
+    "point": [
+     21,
+     19
+    ],
+    "witness_frequency_ghz": 5.0
+   },
+   "evidence_zip": "/workspace/analysis/out/evidence/05-dispersion-run-11-left.evidence.zip",
+   "evidence_sha256": "bdc667663f20dc121dc0d618ff3c88c599710845142a136a6ef3f03e5d08c07c",
+   "evidence_bytes": 1321164,
+   "replay_ok": true,
+   "elapsed_s": 0.5
+  },
+  {
+   "run_id": "run-3f5e269cec350acd51ffd5569f33",
+   "operation": "dispersion",
+   "capture_names": [
+    "run-11"
+   ],
+   "capture_ids": [
+    "cap-3805e90ec51f384e57a38b089307"
+   ],
+   "label": "普通频散报告(原入口) run-11 区right，held=5GHz",
+   "notes": "NearFieldProbe Frequency dispersion with a held observation 原操作复算；五频自有校准/抬升恢复，5GHz留作见证频，单Debye网格选τ，30/30区单元格通过。",
+   "options": {
+    "roi": [
+     41,
+     24,
+     47,
+     29
+    ],
+    "point": [
+     44,
+     26
+    ],
+    "witness_frequency_ghz": 5.0
+   },
+   "evidence_zip": "/workspace/analysis/out/evidence/06-dispersion-run-11-right.evidence.zip",
+   "evidence_sha256": "cbe81621a4698eead11eb8ada7c18f8d4f181faa314f7b294a1deb945f40cd29",
+   "evidence_bytes": 1321042,
+   "replay_ok": true,
+   "elapsed_s": 0.5
+  },
+  {
+   "run_id": "run-eda14ac64dd06d78f91fe8466d0f",
+   "operation": "dispersion",
+   "capture_names": [
+    "run-12"
+   ],
+   "capture_ids": [
+    "cap-2859defe5ddc7d6ab5c855e058f3"
+   ],
+   "label": "普通频散报告(原入口) run-12 区left，held=5GHz",
+   "notes": "NearFieldProbe Frequency dispersion with a held observation 原操作复算；五频自有校准/抬升恢复，5GHz留作见证频，单Debye网格选τ，30/30区单元格通过。",
+   "options": {
+    "roi": [
+     19,
+     16,
+     24,
+     22
+    ],
+    "point": [
+     21,
+     19
+    ],
+    "witness_frequency_ghz": 5.0
+   },
+   "evidence_zip": "/workspace/analysis/out/evidence/07-dispersion-run-12-left.evidence.zip",
+   "evidence_sha256": "c9dd7d8c95348335f918747607623a28ffb22ab833313f2b1a9811abe5b8e9d2",
+   "evidence_bytes": 1321312,
+   "replay_ok": true,
+   "elapsed_s": 0.6
+  },
+  {
+   "run_id": "run-2fae70c23c75c311b517ac7101f3",
+   "operation": "dispersion",
+   "capture_names": [
+    "run-12"
+   ],
+   "capture_ids": [
+    "cap-2859defe5ddc7d6ab5c855e058f3"
+   ],
+   "label": "普通频散报告(原入口) run-12 区right，held=5GHz",
+   "notes": "NearFieldProbe Frequency dispersion with a held observation 原操作复算；五频自有校准/抬升恢复，5GHz留作见证频，单Debye网格选τ，30/30区单元格通过。",
+   "options": {
+    "roi": [
+     41,
+     24,
+     47,
+     29
+    ],
+    "point": [
+     44,
+     26
+    ],
+    "witness_frequency_ghz": 5.0
+   },
+   "evidence_zip": "/workspace/analysis/out/evidence/08-dispersion-run-12-right.evidence.zip",
+   "evidence_sha256": "8063532a45861c4589754ad9a93a48cae30922742fbaf0313f9146523dd92984",
+   "evidence_bytes": 1321050,
+   "replay_ok": true,
+   "elapsed_s": 0.5
+  }
+ ],
+ "catalog_saved_count": 13,
+ "catalog_capture_count": 12
+}

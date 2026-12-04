@@ -1,0 +1,158 @@
+{
+ "task": "gsb_solo_253_3 guarded-spectrum assessment",
+ "primary_writable_k": [
+  1.67,
+  -1.01
+ ],
+ "signed_zone": "left",
+ "k_grid_step": 0.01,
+ "k_within_writable_gain": {
+  "real": [
+   0,
+   3
+  ],
+  "imaginary": [
+   -2,
+   0
+  ]
+ },
+ "run_pair_zone_fits": {
+  "left": {
+   "G_uS": 7.2001,
+   "Cinf_fF": 4.4917,
+   "Cm_fF": 6.4799,
+   "tau_m_ns": 0.02291,
+   "Cf_guard_fF": 6.7207,
+   "tau_f_guard_ns": 0.02985,
+   "rms_uS": 0.1844,
+   "guard_tau_boot_median_ns": 0.03001
+  },
+  "right": {
+   "G_uS": 11.302,
+   "Cinf_fF": 3.9792,
+   "Cm_fF": 8.3658,
+   "tau_m_ns": 0.03483,
+   "Cf_guard_fF": 8.7245,
+   "tau_f_guard_ns": 0.01785,
+   "rms_uS": 0.4118,
+   "guard_tau_boot_median_ns": 0.01791
+  }
+ },
+ "domain": {
+  "grid_points": 60501,
+  "shared_both_zones_pass": 0,
+  "left_deliverable_points": 181,
+  "right_deliverable_points": 310
+ },
+ "sheet_at_primary_k": {
+  "left": {
+   "guard_residual_fraction": 0.00426,
+   "material_retention_fraction": 0.12862,
+   "deliverable": true
+  },
+  "right": {
+   "guard_residual_fraction": 0.22437,
+   "material_retention_fraction": 0.07908,
+   "deliverable": false
+  }
+ },
+ "right_alternative_k": [
+  2.21,
+  -1.09
+ ],
+ "installed_rechecks": {
+  "bridge-21+22": {
+   "registered_k": [
+    1.67,
+    -1.01
+   ],
+   "left": {
+    "rg": 0.01019,
+    "rm": 0.12716,
+    "deliverable": true
+   },
+   "right": {
+    "rg": 0.22041,
+    "rm": 0.07989,
+    "deliverable": false
+   }
+  },
+  "bridge-61+62": {
+   "registered_k": [
+    2.21,
+    -1.09
+   ],
+   "left": {
+    "rg": 0.28312,
+    "rm": 0.11726,
+    "deliverable": false
+   },
+   "right": {
+    "rg": 0.00263,
+    "rm": 0.37819,
+    "deliverable": true
+   }
+  }
+ },
+ "rated_bias": {
+  "rated-21": {
+   "group_k": [
+    1.67,
+    -1.01
+   ],
+   "left_median_dG_uS": 1.4458,
+   "pairs": 30,
+   "status": "confirm"
+  },
+  "rated-22": {
+   "group_k": [
+    1.67,
+    -1.01
+   ],
+   "left_median_dG_uS": 14.943,
+   "pairs": 30,
+   "status": "reject"
+  },
+  "rated-23": {
+   "group_k": [
+    1.67,
+    -1.01
+   ],
+   "left_median_dG_uS": null,
+   "pairs": 0,
+   "status": "pending"
+  },
+  "rated-61": {
+   "group_k": [
+    2.21,
+    -1.09
+   ],
+   "left_median_dG_uS": 1.5635,
+   "pairs": 30,
+   "status": "confirm"
+  },
+  "rated-62": {
+   "group_k": [
+    2.21,
+    -1.09
+   ],
+   "left_median_dG_uS": 15.0357,
+   "pairs": 30,
+   "status": "reject"
+  },
+  "rated-63": {
+   "group_k": [
+    2.21,
+    -1.09
+   ],
+   "left_median_dG_uS": null,
+   "pairs": 0,
+   "status": "pending"
+  }
+ },
+ "requisition_gate": "not_passed_current_batch: one reject + one pending per group; await fresh package recompute",
+ "workbench_library": "/workspace/analysis/library/nearfieldprobe.sqlite",
+ "master_run_id": "run-b98f5ceaed0a636846739ac4ff81",
+ "evidence_dir": "/workspace/analysis/out/evidence",
+ "report": "/workspace/analysis/out/MASTER-REPORT.md"
+}

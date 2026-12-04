@@ -1,0 +1,27 @@
+capture bridge-21   -> cap-f327964edf8fa13a0cf562627721 added=True
+capture bridge-22   -> cap-ec07080a9ad759cb9963d3d9fe01 added=True
+capture bridge-61   -> cap-b65a8c47bf1f4e2e3b5438d1e572 added=True
+capture bridge-62   -> cap-ca8285238aa7425f9ddd182e5344 added=True
+capture rated-21    -> cap-62565542788330db32a85e8219c9 added=True
+capture rated-22    -> cap-bb0a9631d4386959ae1cf318b3ac added=True
+capture rated-23    -> cap-beac17334602d6faef1219e234c6 added=True
+capture rated-61    -> cap-6fccf91a4a5b20d2dffaf1e53107 added=True
+capture rated-62    -> cap-48842d5eb19f078d782839335b12 added=True
+capture rated-63    -> cap-9a06f58fdd4b66d13326395e417a added=True
+capture run-11      -> cap-3805e90ec51f384e57a38b089307 added=True
+capture run-12      -> cap-2859defe5ddc7d6ab5c855e058f3 added=True
+SAVED guarded-pair   ['run-11', 'run-12'] -> run-b98f5ceaed0a636846739ac4ff81 evidence=3783087B replay=True (82.1s)
+SAVED guarded-pair   ['bridge-21', 'bridge-22'] -> run-f04808a129b75f803a7c8db1bfc2 evidence=3783833B replay=True (84.8s)
+SAVED guarded-pair   ['bridge-61', 'bridge-62'] -> run-9a6466eaa743f46ba858a7442754 evidence=3784138B replay=True (82.1s)
+SAVED rated-bias     ['rated-21'] -> run-789650ef3e6926c2dbfea376aa52 evidence=1294958B replay=True (0.2s)
+SAVED rated-bias     ['rated-22'] -> run-0340e5d3c912c96e84e48254307b evidence=1294802B replay=True (0.2s)
+SAVED rated-bias     ['rated-23'] -> run-94a965e2b7f006f007f389c76bcb evidence=1292892B replay=True (0.2s)
+SAVED rated-bias     ['rated-61'] -> run-ea10f9ab4a01f6f8a8a7c2b8e0d7 evidence=1294935B replay=True (0.2s)
+SAVED rated-bias     ['rated-62'] -> run-489a50c0f472419eddb054783288 evidence=1294885B replay=True (0.2s)
+SAVED rated-bias     ['rated-63'] -> run-13cb1a0fa7c8c067568b4a136256 evidence=1292882B replay=True (0.2s)
+SAVED dispersion     ['run-11'] -> run-125a992ee1ebabd4ed5277bc51b0 evidence=1321164B replay=True (0.5s)
+SAVED dispersion     ['run-11'] -> run-3f5e269cec350acd51ffd5569f33 evidence=1321042B replay=True (0.5s)
+SAVED dispersion     ['run-12'] -> run-eda14ac64dd06d78f91fe8466d0f evidence=1321312B replay=True (0.6s)
+SAVED dispersion     ['run-12'] -> run-2fae70c23c75c311b517ac7101f3 evidence=1321050B replay=True (0.5s)
+
+INDEX -> /workspace/analysis/out/saved_findings.json; saved findings=13; library saved=13 captures=12

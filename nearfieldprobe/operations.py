@@ -5,7 +5,7 @@ from types import MappingProxyType
 
 import numpy as np
 
-from . import approach, calibration, drift, edges, films, impedance, inspection, materials, morphology, repeats, reporting, robustness, source_audit, spectra, zones
+from . import approach, calibration, drift, edges, films, guarded, impedance, inspection, materials, morphology, repeats, reporting, robustness, source_audit, spectra, zones
 from .geometry import Box
 from .layers import Analysis, Layer, Reason
 from .native import InputError, object_value, points
@@ -443,6 +443,113 @@ def analyse_loss_growth(capture, index, options, box, other):
                                                   details["native_increasing_loss_slope"]+details["native_decreasing_loss_slope"],"cells")}
 
 
+def _jsonable(value):
+    """Convert numpy scalars/arrays and nested containers to JSON-ready data."""
+    if isinstance(value, dict):
+        return {str(k): _jsonable(v) for k, v in value.items()}
+    if isinstance(value, (list, tuple)):
+        return [_jsonable(v) for v in value]
+    if isinstance(value, np.ndarray):
+        return value.tolist()
+    if isinstance(value, (np.generic,)):
+        return value.item()
+    return value
+
+
+def analyse_guarded_pair(capture, index, options, box, other):
+    """Guarded two-branch joint solve + shared complex-k domain (work card)."""
+    card = guarded.load_card(options.get("work_card_path")) if options.get("work_card_path") else guarded.DEFAULT_CARD
+    receipt, domain, zone_fits = guarded.analyze_guard_pair(
+        capture, other, card=card,
+        bootstrap=int(options.get("bootstrap", 0) or 0),
+        signed_zone=options.get("signed_zone"),
+        selected_k=options.get("selected_k"),
+        pair_label=options.get("label"))
+    rg_max = card["bridge"]["maximum_fraction_of_raw_fixture_branch_remaining"]
+    rm_min = card["bridge"]["minimum_fraction_of_raw_material_relaxation_remaining"]
+    rg_surfaces = {z: np.asarray(domain["per_zone"][z]["guard_residual_fraction"]) for z in guarded.ZONE_ORDER}
+    rm_surfaces = {z: np.asarray(domain["per_zone"][z]["material_retention_fraction"]) for z in guarded.ZONE_ORDER}
+    rg_worst = np.maximum(rg_surfaces["left"], rg_surfaces["right"])
+    rm_worst = np.minimum(rm_surfaces["left"], rm_surfaces["right"])
+    shared = np.asarray(domain["all_zones_deliverable"], dtype=bool)
+    zone_map = np.zeros(capture.shape, dtype=float)
+    zone_valid = np.zeros(capture.shape, dtype=bool)
+    for code, z in enumerate(guarded.ZONE_ORDER, start=1):
+        mask = guarded.zone_mask(capture.shape, z)
+        zone_map[mask] = code
+        zone_valid |= mask
+    layers = (
+        raster("guarded-k-guard-residual-worst",
+               "Shared-k worst-zone guard residual fraction (4% limit)", "fraction",
+               rg_worst, np.ones_like(rg_worst, dtype=bool), "sequential"),
+        raster("guarded-k-material-retention-worst",
+               "Shared-k worst-zone material relaxation retention (10% floor)", "fraction",
+               rm_worst, np.ones_like(rm_worst, dtype=bool), "sequential"),
+        raster("guarded-k-shared-feasible",
+               "Grid k passing both zones (guard<=4% and material>=10%)", "class",
+               shared.astype(float), np.ones_like(shared, dtype=bool), "zones", (0, 1)),
+        raster("guarded-workcard-zones",
+               "Work-card left/right assessment zones on the native raster", "zone",
+               zone_map, zone_valid, "zones", (0, 2)),
+    )
+    facts = _jsonable(receipt)
+    facts["domain_grid_axes"] = {"real_count": len(domain["grid_real"]),
+                                 "imag_count": len(domain["grid_imag"]),
+                                 "real_values": domain["grid_real"],
+                                 "imag_values": domain["grid_imag"]}
+    facts["thresholds"] = {"guard_residual_max_fraction": rg_max,
+                          "material_retention_min_fraction": rm_min}
+    signed = receipt.get("signoff")
+    primary = metric("Shared-k grid points passing both zones",
+                     domain["counts"]["shared_all_zones_pass"], "grid points")
+    facts["primary_metric"] = primary
+    if signed:
+        facts["primary_metric"] = metric(
+            f"Signed zone {signed['signed_zone']} writable k",
+            f"[{signed['writable_k'][0]:.2f}, {signed['writable_k'][1]:.2f}]", "complex")
+    return layers, facts
+
+
+def analyse_rated_bias(capture, index, options, box, other):
+    """Rated-bias repeatability pairing on the package's own calibration/lift."""
+    card = guarded.load_card(options.get("work_card_path")) if options.get("work_card_path") else guarded.DEFAULT_CARD
+    zones = options.get("zones") or ["left", "right"]
+    primary_zone = options.get("zone", "left")
+    checks = {}
+    primary_result = None
+    for zone in zones:
+        result = guarded.rated_bias_check(capture, zone=zone, card=card)
+        checks[zone] = result
+        if zone == primary_zone:
+            primary_result = result
+    if primary_result is None:
+        primary_result = checks[zones[0]]
+    delta = primary_result["delta_grid_uS"]
+    pair_mask = primary_result["pair_mask"]
+    layers = (
+        raster("rated-5ghz-delta-g",
+               "Rated falling-minus-rising 5 GHz conductance change at paired origins",
+               "µS", delta, pair_mask, "diverging", (-6.0, 6.0)),
+        raster("rated-paired-origins",
+               "Origins paired on the same measured gap with own support", "class",
+               pair_mask.astype(float), guarded.zone_mask(capture.shape, primary_zone),
+               "zones", (0, 1)),
+    )
+    facts = {"engine": guarded.ENGINE, "package": capture.info.get("title"),
+             "primary_zone": primary_zone,
+             "rated_checks": {z: _jsonable({k: v for k, v in r.items()
+                                            if k not in ("pair_mask", "delta_grid_uS")})
+                              for z, r in checks.items()},
+             "workcard_receipt": card["receipt"]}
+    med = primary_result.get("signed_delta_median_uS")
+    facts["primary_metric"] = metric(
+        f"Paired median 5 GHz conductance difference ({primary_zone})",
+        med if med is not None else None, "µS")
+    facts["decision"] = primary_result.get("decision")
+    facts["status"] = primary_result.get("status")
+    return layers, facts
+
+
 @dataclass(frozen=True)
 class Operation:
     name: str
@@ -480,6 +587,8 @@ BASE = {
     "travel-support":Operation("Forward and reverse physical coverage","Source",analyse_travel_support,"Measure flags available under both recorded scanning directions."),
     "impedance":Operation("Equivalent local series impedance","Material",analyse_impedance,"Compute conditional Z and capacitive loss from supported local native admittance."),
     "loss-slope":Operation("Native conductance change across frequency","Material",analyse_loss_growth,"Measure a signed conductance slope jointly with the actual supported band."),
+    "guarded-pair":Operation("Guarded two-branch spectrum and shared bridge kernel","Material",analyse_guarded_pair,"Jointly solve the shared material and guard branches from two angle-separated original passes with each pass calibration, lifts and support; map the writable complex-k domain and recheck registered coefficients.",True),
+    "rated-bias":Operation("Rated bias repeatability pairing","Verify",analyse_rated_bias,"Pair the low/high bias approaches on the same measured gap in the signed zone and read the own-calibrated 5 GHz conductance median change."),
 }
 OPERATIONS = MappingProxyType(BASE)
 

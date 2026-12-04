@@ -1,0 +1,108 @@
+########## calibration / approach diagnostics at 5 GHz and worst freq
+run-11     ang= 36.0
+f= 2.5 witErr=2.81e-05(P) appRMS=0.412 appWit=0.56(P) scale=0.774 dec=0.711 stray=(0.51,11.18)
+f= 3.5 witErr=1.37e-05(P) appRMS=0.399 appWit=0.49(P) scale=0.794 dec=0.688 stray=(0.68,15.96)
+f= 5.0 witErr=1.77e-05(P) appRMS=0.410 appWit=0.45(P) scale=0.830 dec=0.650 stray=(0.65,22.50)
+f= 6.5 witErr=1.67e-05(P) appRMS=0.322 appWit=0.33(P) scale=0.865 dec=0.614 stray=(0.42,29.13)
+f= 8.0 witErr=1.46e-05(P) appRMS=0.342 appWit=0.35(P) scale=0.900 dec=0.577 stray=(0.35,36.25)
+None
+run-12     ang= 59.0
+f= 2.5 witErr=1.27e-05(P) appRMS=0.445 appWit=0.43(P) scale=0.773 dec=0.710 stray=(0.47,11.64)
+f= 3.5 witErr=1.04e-05(P) appRMS=0.334 appWit=0.40(P) scale=0.796 dec=0.691 stray=(0.13,15.67)
+f= 5.0 witErr=5.45e-06(P) appRMS=0.315 appWit=0.38(P) scale=0.830 dec=0.650 stray=(0.52,22.68)
+f= 6.5 witErr=2.69e-05(P) appRMS=0.285 appWit=0.37(P) scale=0.865 dec=0.613 stray=(0.48,29.11)
+f= 8.0 witErr=3.88e-06(P) appRMS=0.301 appWit=0.47(P) scale=0.900 dec=0.575 stray=(0.48,36.24)
+None
+bridge-21  ang= 36.0
+f= 2.5 witErr=2.18e-05(P) appRMS=0.432 appWit=0.64(P) scale=0.771 dec=0.712 stray=(0.41,11.42)
+f= 3.5 witErr=1.77e-05(P) appRMS=0.394 appWit=0.83(P) scale=0.795 dec=0.689 stray=(0.32,15.84)
+f= 5.0 witErr=1.89e-05(P) appRMS=0.300 appWit=0.53(P) scale=0.830 dec=0.650 stray=(0.45,22.37)
+f= 6.5 witErr=1.51e-05(P) appRMS=0.246 appWit=0.56(P) scale=0.865 dec=0.613 stray=(-0.01,29.47)
+f= 8.0 witErr=1.64e-05(P) appRMS=0.281 appWit=0.28(P) scale=0.900 dec=0.576 stray=(0.26,36.04)
+None
+bridge-22  ang= 59.0
+f= 2.5 witErr=1.97e-05(P) appRMS=0.389 appWit=0.69(P) scale=0.770 dec=0.715 stray=(0.37,11.39)
+f= 3.5 witErr=1.15e-05(P) appRMS=0.403 appWit=0.52(P) scale=0.795 dec=0.687 stray=(0.68,15.68)
+f= 5.0 witErr=1.41e-05(P) appRMS=0.332 appWit=0.55(P) scale=0.830 dec=0.650 stray=(0.32,22.73)
+f= 6.5 witErr=1.28e-05(P) appRMS=0.274 appWit=0.24(P) scale=0.865 dec=0.613 stray=(0.50,29.56)
+f= 8.0 witErr=1.55e-05(P) appRMS=0.236 appWit=0.38(P) scale=0.900 dec=0.576 stray=(0.29,36.46)
+None
+bridge-61  ang= 36.0
+f= 2.5 witErr=1.01e-05(P) appRMS=0.424 appWit=0.71(P) scale=0.772 dec=0.711 stray=(0.39,11.43)
+f= 3.5 witErr=2.00e-06(P) appRMS=0.338 appWit=0.61(P) scale=0.795 dec=0.686 stray=(0.36,15.92)
+f= 5.0 witErr=1.45e-05(P) appRMS=0.389 appWit=0.58(P) scale=0.830 dec=0.649 stray=(0.32,22.50)
+f= 6.5 witErr=1.61e-05(P) appRMS=0.301 appWit=0.56(P) scale=0.865 dec=0.613 stray=(0.51,29.66)
+f= 8.0 witErr=1.60e-05(P) appRMS=0.299 appWit=0.48(P) scale=0.900 dec=0.575 stray=(0.37,36.37)
+None
+bridge-62  ang= 59.0
+f= 2.5 witErr=1.64e-05(P) appRMS=0.407 appWit=0.46(P) scale=0.774 dec=0.709 stray=(0.34,11.22)
+f= 3.5 witErr=1.18e-05(P) appRMS=0.398 appWit=0.52(P) scale=0.796 dec=0.685 stray=(0.75,15.73)
+f= 5.0 witErr=1.52e-05(P) appRMS=0.317 appWit=0.50(P) scale=0.830 dec=0.650 stray=(0.16,22.73)
+f= 6.5 witErr=8.41e-06(P) appRMS=0.427 appWit=0.32(P) scale=0.865 dec=0.613 stray=(0.32,29.31)
+f= 8.0 witErr=1.67e-05(P) appRMS=0.283 appWit=0.51(P) scale=0.900 dec=0.576 stray=(0.29,36.23)
+None
+rated-21   ang= 36.0
+f= 2.5 witErr=2.22e-05(P) appRMS=0.491 appWit=0.54(P) scale=0.773 dec=0.712 stray=(0.44,11.54)
+f= 3.5 witErr=6.69e-06(P) appRMS=0.375 appWit=0.41(P) scale=0.795 dec=0.688 stray=(0.58,15.63)
+f= 5.0 witErr=9.12e-06(P) appRMS=0.281 appWit=0.67(P) scale=0.830 dec=0.649 stray=(0.49,22.59)
+f= 6.5 witErr=1.74e-05(P) appRMS=0.381 appWit=0.64(P) scale=0.864 dec=0.614 stray=(0.31,29.76)
+f= 8.0 witErr=8.56e-06(P) appRMS=0.283 appWit=0.27(P) scale=0.900 dec=0.576 stray=(0.28,35.89)
+None
+
+########## zone spectra compact (G/B uS)
+
+run-11 theta=36.0
+  left  G[  66.06  109.14  172.75  227.12  270.35]
+  left  B[ 217.19  280.30  348.80  396.78  433.76]
+  right G[  78.76  122.97  182.57  230.33  267.61]
+  right B[ 207.75  261.24  317.45  355.04  387.50]
+
+run-12 theta=59.0
+  left  G[  50.30   82.36  131.88  174.75  210.04]
+  left  B[ 183.73  239.35  305.06  353.94  393.27]
+  right G[  92.80  148.10  228.35  296.54  352.79]
+  right B[ 256.73  324.91  397.75  447.35  481.60]
+
+bridge-21 theta=36.0
+  left  G[  66.32  108.83  172.88  227.58  270.96]
+  left  B[ 217.71  279.54  348.46  396.94  434.71]
+  right G[  79.08  122.80  182.95  230.96  267.88]
+  right B[ 208.01  260.59  316.36  355.90  387.99]
+
+bridge-22 theta=59.0
+  left  G[  50.70   82.43  131.87  175.21  209.97]
+  left  B[ 184.02  239.74  304.85  353.54  392.91]
+  right G[  93.35  148.21  228.47  296.76  352.10]
+  right B[ 257.16  325.41  396.79  444.79  480.78]
+
+bridge-61 theta=36.0
+  left  G[  66.13  109.00  172.73  226.97  270.55]
+  left  B[ 216.99  279.75  347.95  395.69  433.11]
+  right G[  79.07  122.97  182.82  230.94  267.88]
+  right B[ 207.92  261.52  316.77  356.54  387.22]
+
+bridge-62 theta=59.0
+  left  G[  50.63   82.51  132.07  175.34  210.07]
+  left  B[ 183.78  240.26  305.02  354.02  393.48]
+  right G[  93.10  148.33  228.51  297.05  352.21]
+  right B[ 257.00  325.44  396.68  445.75  480.54]
+
+########## single-pass fits (card angle assignment)
+run-11     th= 36.0 G=  8.855 Cinf= 3.371 Cm=10.448@0.02890 Cf= 3.012@0.00400 RMS= 4.468
+run-12     th= 59.0 G=  9.184 Cinf= 4.174 Cm= 4.972@0.01803 Cf=13.204@0.03242 RMS= 1.517
+bridge-21  th= 36.0 G=  9.618 Cinf= 3.357 Cm=10.411@0.02873 Cf= 3.027@0.00400 RMS= 4.489
+bridge-22  th= 59.0 G=  8.726 Cinf= 4.202 Cm= 4.987@0.01826 Cf=13.228@0.03277 RMS= 1.421
+bridge-61  th= 36.0 G=  9.127 Cinf= 3.389 Cm=10.452@0.02880 Cf= 2.924@0.00400 RMS= 4.514
+bridge-62  th= 59.0 G=  8.722 Cinf= 4.195 Cm= 5.004@0.01819 Cf=13.221@0.03280 RMS= 1.423
+
+########## cross-pass transfer: fit on run-12, predict run-11
+run-12 solution: G=9.1841 Cinf=4.1745 Cm=4.9715 tm=0.01803 Cf=13.2038 tf=0.03242
+  swap=False run-11 left: RMS=51.703 max= 65.28  predG8=  327.18 obsG8=  270.35 predB8=  465.89 obsB8=  433.76
+  swap=False run-11 right: RMS=33.534 max= 38.88  predG8=  235.75 obsG8=  267.61 predB8=  409.78 obsB8=  387.50
+  swap=True run-11 left: RMS=36.036 max= 42.10  predG8=  235.75 obsG8=  270.35 predB8=  409.78 obsB8=  433.76
+  swap=True run-11 right: RMS=73.226 max= 98.45  predG8=  327.18 obsG8=  267.61 predB8=  465.89 obsB8=  387.50
+
+########## fit run-11 with fixed taus from run-12 solution, linear coeffs
+  tm=0.0180 tf=0.0324 c=[26.1787  3.1145  8.5899  3.6184] RMS=13.996
+  tm=0.0180 tf=0.0324 c=[26.2282  3.1088  8.5879  3.6238] RMS=14.016
+  tm=0.0270 tf=0.0246 c=[12.7518  4.3574  9.3327  2.6497] RMS=9.691

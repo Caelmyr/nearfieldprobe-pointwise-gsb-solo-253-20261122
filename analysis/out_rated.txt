@@ -1,0 +1,42 @@
+==========================================================================================
+rated-21 k= [1.67, -1.01] rated_control= [{'actual_bias_V': 1.0, 'prior_bias_V': 0.6, 'sweep': 'rated-rising'}, {'actual_bias_V': 1.0, 'prior_bias_V': 1.4, 'sweep': 'rated-falling'}]
+  left  status=confirm  pairs=30 med=1.446 mad=0.376 calonly=1.143 gapdmax=0.0 bias_ok=True
+    zone cells=30 rawSup0=30 rawSup1=30 valid0=30 valid1=30 gap0 range=(0.1294,0.1664) gap1 range=(0.1294,0.1664) |dg|max=0.000000
+  right status=confirm  pairs=13 med=1.424 mad=0.373 calonly=1.161 gapdmax=0.0 bias_ok=True
+    zone cells=30 rawSup0=30 rawSup1=30 valid0=13 valid1=13 gap0 range=(0.0581,0.0905) gap1 range=(0.0581,0.0905) |dg|max=0.000000
+==========================================================================================
+rated-22 k= [1.67, -1.01] rated_control= [{'actual_bias_V': 1.0, 'prior_bias_V': 0.6, 'sweep': 'rated-rising'}, {'actual_bias_V': 1.0, 'prior_bias_V': 1.4, 'sweep': 'rated-falling'}]
+  left  status=reject   pairs=30 med=14.943 mad=0.412 calonly=11.799 gapdmax=0.0 bias_ok=True
+    zone cells=30 rawSup0=30 rawSup1=30 valid0=30 valid1=30 gap0 range=(0.1294,0.1664) gap1 range=(0.1294,0.1664) |dg|max=0.000000
+  right status=reject   pairs=13 med=14.938 mad=0.416 calonly=12.18 gapdmax=0.0 bias_ok=True
+    zone cells=30 rawSup0=30 rawSup1=30 valid0=13 valid1=13 gap0 range=(0.0581,0.0905) gap1 range=(0.0581,0.0905) |dg|max=0.000000
+==========================================================================================
+rated-23 k= [1.67, -1.01] rated_control= [{'actual_bias_V': 1.0, 'prior_bias_V': 0.6, 'sweep': 'rated-rising'}, {'actual_bias_V': 1.0, 'prior_bias_V': 1.4, 'sweep': 'rated-falling'}]
+  left  status=pending  pairs= 0 med=None mad=None calonly=None gapdmax=None bias_ok=True
+    reason: insufficient paired supported origins or missing bias ledger; necessary state/pairing support missing -> supplement
+    zone cells=30 rawSup0=30 rawSup1=0 valid0=30 valid1=0 gap0 range=(0.1294,0.1664) gap1 range=(0.1294,0.1664) |dg|max=0.000000
+  right status=pending  pairs= 0 med=None mad=None calonly=None gapdmax=None bias_ok=True
+    reason: insufficient paired supported origins or missing bias ledger; necessary state/pairing support missing -> supplement
+    zone cells=30 rawSup0=30 rawSup1=0 valid0=13 valid1=0 gap0 range=(0.0581,0.0905) gap1 range=(0.0581,0.0905) |dg|max=0.000000
+==========================================================================================
+rated-61 k= [2.21, -1.09] rated_control= [{'actual_bias_V': 1.0, 'prior_bias_V': 0.6, 'sweep': 'rated-rising'}, {'actual_bias_V': 1.0, 'prior_bias_V': 1.4, 'sweep': 'rated-falling'}]
+  left  status=confirm  pairs=30 med=1.564 mad=0.432 calonly=1.235 gapdmax=0.0 bias_ok=True
+    zone cells=30 rawSup0=30 rawSup1=30 valid0=30 valid1=30 gap0 range=(0.1249,0.1640) gap1 range=(0.1249,0.1640) |dg|max=0.000000
+  right status=confirm  pairs=12 med=1.568 mad=0.407 calonly=1.282 gapdmax=0.0 bias_ok=True
+    zone cells=30 rawSup0=30 rawSup1=30 valid0=12 valid1=12 gap0 range=(0.0594,0.0883) gap1 range=(0.0594,0.0883) |dg|max=0.000000
+==========================================================================================
+rated-62 k= [2.21, -1.09] rated_control= [{'actual_bias_V': 1.0, 'prior_bias_V': 0.6, 'sweep': 'rated-rising'}, {'actual_bias_V': 1.0, 'prior_bias_V': 1.4, 'sweep': 'rated-falling'}]
+  left  status=reject   pairs=30 med=15.036 mad=0.463 calonly=11.903 gapdmax=0.0 bias_ok=True
+    zone cells=30 rawSup0=30 rawSup1=30 valid0=30 valid1=30 gap0 range=(0.1249,0.1640) gap1 range=(0.1249,0.1640) |dg|max=0.000000
+  right status=reject   pairs=12 med=15.08 mad=0.419 calonly=12.331 gapdmax=0.0 bias_ok=True
+    zone cells=30 rawSup0=30 rawSup1=30 valid0=12 valid1=12 gap0 range=(0.0594,0.0883) gap1 range=(0.0594,0.0883) |dg|max=0.000000
+==========================================================================================
+rated-63 k= [2.21, -1.09] rated_control= [{'actual_bias_V': 1.0, 'prior_bias_V': 0.6, 'sweep': 'rated-rising'}, {'actual_bias_V': 1.0, 'prior_bias_V': 1.4, 'sweep': 'rated-falling'}]
+  left  status=pending  pairs= 0 med=None mad=None calonly=None gapdmax=None bias_ok=True
+    reason: insufficient paired supported origins or missing bias ledger; necessary state/pairing support missing -> supplement
+    zone cells=30 rawSup0=30 rawSup1=0 valid0=30 valid1=0 gap0 range=(0.1249,0.1640) gap1 range=(0.1249,0.1640) |dg|max=0.000000
+  right status=pending  pairs= 0 med=None mad=None calonly=None gapdmax=None bias_ok=True
+    reason: insufficient paired supported origins or missing bias ledger; necessary state/pairing support missing -> supplement
+    zone cells=30 rawSup0=30 rawSup1=0 valid0=12 valid1=0 gap0 range=(0.0594,0.0883) gap1 range=(0.0594,0.0883) |dg|max=0.000000
+
+saved /workspace/analysis/out_rated.json
